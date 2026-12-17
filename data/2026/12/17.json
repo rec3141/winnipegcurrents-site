@@ -36,7 +36,8 @@
       "blurb": "A three-band local bill at the Osborne Village taphouse: 4Evermore, OZCONSCIOUS and The Lovers.",
       "tags": [],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "60th Anniversary of How the Grinch Stole Christmas",
@@ -51,7 +52,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Astronomy Night: Winter Constellations",
@@ -66,7 +68,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "b.o.a.t.",
@@ -80,7 +83,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Blood Bowl Weekly Play",
@@ -92,7 +96,8 @@
       "blurb": "Games Workshop's fantasy-football tabletop game gets a weekly league night at the Osborne game shop.",
       "tags": [],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Brandon Men's Bonspiel with a Berth",
@@ -104,7 +109,8 @@
       "blurb": "A competitive men's bonspiel whose winner earns a berth in the provincial men's championship. Strong teams from across Manitoba usually enter.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "C'était beau, c'était intéressant, j'ai vraiment aimé ça!",
@@ -118,7 +124,8 @@
         "free"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Candlelight: Christmas Classics",
@@ -132,7 +139,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Christmas Toddler Time",
@@ -147,7 +155,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Cindy & The City: The 4th Annual Sick + Twisted Holiday Panto",
@@ -162,7 +171,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Craft Makers Expo",
@@ -176,7 +186,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Dinner and a Movie: National Lampoon's Christmas Vacation",
@@ -190,7 +201,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Dome@Home for the Holidays",
@@ -204,7 +216,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Downtown Winnipeg Farmers' Market",
@@ -218,7 +231,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Dungeons & Dragons Night",
@@ -230,7 +244,8 @@
       "blurb": "Weekly beginner-friendly Thursday D&D table: dungeon masters run the story, and staff can print character sheets and lend dice. The regular $12 gaming fee applies.",
       "tags": [],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Family Art Night",
@@ -245,7 +260,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Family Chess Club",
@@ -260,7 +276,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Fireside Chats: Talks on Indigenous Knowledges",
@@ -274,7 +291,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Heartsleeve",
@@ -288,7 +306,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "It's a Wonderful Life",
@@ -302,7 +321,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Jacob Brodovsky – \"Tell The Kids We Tried\" Album Release",
@@ -316,7 +336,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Kissed by Fire, Evan James St Cyr & The Ryan Whiskeys",
@@ -330,7 +351,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Local Friends, Music, Pop-ups, and More!",
@@ -344,7 +366,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Trivia Night",
@@ -358,7 +381,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Anne of Green Gables – The Musical",
@@ -373,7 +397,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "The Best Way Is by Accident",
@@ -387,7 +412,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "One eye filled with night",
@@ -401,7 +427,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Zoo Lights",
@@ -416,7 +443,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Canad Inns Winter Wonderland",
@@ -431,7 +459,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Visit with Santa",
@@ -445,7 +474,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Free Holiday Swims",
@@ -460,7 +490,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Grandpa's Home Alone",
@@ -474,7 +505,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "The Proper Pub Quiz",
@@ -488,7 +520,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "A Holiday Heist Like No Other",
@@ -503,7 +536,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Asessippi Ski Area Opening Day",
@@ -518,7 +552,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "sky"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Ben Albert",
@@ -532,7 +567,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Best of Bands as Bands: Amyl and the Sniffers, Arctic Monkeys & Steely Dan",
@@ -546,7 +582,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Christmas Family Fun Night",
@@ -561,7 +598,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Christmas on the Hill",
@@ -576,7 +614,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Community Movie Night: How the Grinch Stole Christmas",
@@ -591,7 +630,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "CreativeMornings Winnipeg",
@@ -605,7 +645,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Dinner and a Movie: It's a Wonderful Life",
@@ -619,7 +660,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Downtown Holiday Market",
@@ -633,7 +675,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Flashback Draft",
@@ -647,7 +690,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Friday Night Flicks: Scrooge",
@@ -661,7 +705,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Friday Night Wargaming",
@@ -675,7 +720,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Holiday Story Time",
@@ -690,7 +736,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Imagination Station",
@@ -705,7 +752,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "JV Duo",
@@ -719,7 +767,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Krissmuss & Khaos: A Sinners' Krissmuss",
@@ -733,7 +782,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Late-Night Skiing",
@@ -747,7 +797,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Let's Get Starstuffed",
@@ -759,7 +810,8 @@
       "blurb": "A holiday taproom party for Devil May Care's Starstuff pale ale, a beer brewed with Australian hops.",
       "tags": [],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "LIM Special Match: Long Format",
@@ -773,7 +825,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Makers & Vendors Market: Holiday Market",
@@ -785,7 +838,8 @@
       "blurb": "Last-minute holiday shopping from local makers. Dates and venue lower confidence.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Manitoba Craft Council Christmas Market",
@@ -799,7 +853,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Manitoba Moose vs. Rockford IceHogs",
@@ -814,7 +869,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "roar"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Movie Night: Arthur Christmas",
@@ -829,7 +885,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Munschbusters!",
@@ -844,7 +901,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Nativity Watercolour Workshop",
@@ -858,7 +916,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Prairie Unity Competition Pow Wow",
@@ -873,7 +932,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Public Domain Holiday Special",
@@ -887,7 +947,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Rex: A Dinosaur's Story",
@@ -901,7 +962,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Santa Shops Local",
@@ -915,7 +977,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Shmani, CCIV & Devon Dare",
@@ -929,7 +992,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Snow Place Like Home",
@@ -944,7 +1008,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Stones vs Beatles",
@@ -958,7 +1023,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Broke Spokes with Poison Suckers",
@@ -970,7 +1036,8 @@
       "blurb": "The Broke Spokes (Gordie Farrel, Jaxon Haldane and Grant Siemens) share the bill with raw, trashy garage rockers Poison Suckers, who are touring their second EP, Charmer.",
       "tags": [],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Day She Returns",
@@ -984,7 +1051,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "The Lost Years with Dead Social, Tim Burton Cummings",
@@ -996,7 +1064,8 @@
       "blurb": "Friday-night rock triple bill in Osborne Village: The Lost Years, Dead Social and Tim Burton Cummings.",
       "tags": [],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Pugs",
@@ -1010,7 +1079,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Zabava Hour Live: Christmas Edition",
@@ -1025,7 +1095,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Unwrap The Ska: The Dubtenders with Twist the Invisible Man",
@@ -1039,7 +1110,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Vinterfest Market at IKEA",
@@ -1053,7 +1125,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Winnipeg Holiday Market & Winter Festival",
@@ -1068,7 +1141,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Movie and Games Night",
@@ -1082,7 +1156,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Winnipeg Christmas Map Lights Tour",
@@ -1097,7 +1172,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Two 4 The Show",
@@ -1111,7 +1187,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "RWB Nutcracker",
@@ -1126,7 +1203,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "A Christmas Carol with Ron Robinson and James Hickerson",
@@ -1140,7 +1218,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Alive in the Woods",
@@ -1155,7 +1234,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "sky"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "All Indigenous Comedy",
@@ -1169,7 +1249,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "All Night Reggaeton Christmas Perreo",
@@ -1183,7 +1264,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Arctic Glacier Winter Park Opens",
@@ -1197,7 +1279,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Binge Thinkers Trivia",
@@ -1211,7 +1294,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Breakfast with Santa",
@@ -1225,7 +1309,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Call to Adventure! Dungeons and Dragons",
@@ -1239,7 +1324,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Candlelight: Christmas Carols on Strings",
@@ -1253,7 +1339,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Christmas Bird Count",
@@ -1267,7 +1354,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Falcon Ridge Ski Slopes Opening Day",
@@ -1282,7 +1370,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Family Game Afternoon",
@@ -1297,7 +1386,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Family Game Day",
@@ -1312,7 +1402,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Family Tech Afternoon",
@@ -1327,7 +1418,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Fifth Anniversary Free Christmas Dinner",
@@ -1342,7 +1434,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Friends of the Trolls",
@@ -1356,7 +1449,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Frozen Moon: Good Child Rearing and Solstice Potluck",
@@ -1370,7 +1464,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Game Players Society Game Night",
@@ -1384,7 +1479,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Guided Nature Hike",
@@ -1398,7 +1494,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Hobbs' Elf Squadron",
@@ -1413,7 +1510,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Hobby Workshop: It's All About Giving!",
@@ -1427,7 +1525,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Holiday Function",
@@ -1441,7 +1540,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Holiday Mountain Opening Day",
@@ -1455,7 +1555,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "sky"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Holiday Music at The Leaf",
@@ -1470,7 +1571,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "ILLUMINOVA",
@@ -1484,7 +1586,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "JD Edwards Band",
@@ -1498,7 +1601,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Jets vs. Dallas Stars",
@@ -1512,7 +1616,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Kids Christmas Party",
@@ -1527,7 +1632,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Krampusnacht: A Goth Industrial Xmas Dance Party",
@@ -1541,7 +1647,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Lunch with the Grinch",
@@ -1556,7 +1663,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Malefaction w/ Every Second Counts and Merin",
@@ -1570,7 +1678,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Meet the Grinch at IKEA",
@@ -1585,7 +1694,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Pyjama Days @ the Manitoba Museum",
@@ -1600,7 +1710,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Radiance Summoner Skirmish II",
@@ -1614,7 +1725,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Red Moon Road — Simple Kind of Christmas",
@@ -1628,7 +1740,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Santa on the Farm",
@@ -1643,7 +1756,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Santa's Holiday Layover",
@@ -1658,7 +1772,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Scott Malcolmson",
@@ -1672,7 +1787,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Seussical",
@@ -1687,7 +1803,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Silver Screen Matinee: A Christmas Carol",
@@ -1701,7 +1818,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Skate with Santa",
@@ -1716,7 +1834,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Soapstone Angel",
@@ -1731,7 +1850,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Sound Lounge Members Night 001",
@@ -1745,7 +1865,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "St. Norbert Farmers' Market",
@@ -1759,7 +1880,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "StarCraft TMG Tournament: The First Level",
@@ -1773,7 +1895,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Teen Board Game Afternoon",
@@ -1788,7 +1911,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "The Emo Nightmare Before Christmas w/ DJ Liam Cormier",
@@ -1802,7 +1926,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Night Before Yule",
@@ -1816,7 +1941,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "The Winnipeg Comedy Showcase",
@@ -1830,7 +1956,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Tyndall Christmas Market",
@@ -1842,7 +1969,8 @@
       "blurb": "A pre-Christmas weekend market at the Tyndall Village Community Centre, one of the last chances for handmade gifts before the holidays.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Vilen",
@@ -1856,7 +1984,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "When Chaos Stole Christmas – Mega Battles",
@@ -1868,7 +1997,8 @@
       "blurb": "Holiday mega-battles where players team up to save Santa's sleigh. Age of Sigmar is Dec 19 and Warhammer 40K is Dec 26, both 12-2:30 PM. Ask store staff for mission details.",
       "tags": [],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Winnipeg Hardcore Gives Back",
@@ -1882,7 +2012,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Winter in the Village",
@@ -1896,7 +2027,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "sky"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Yuletide Market",
@@ -1908,7 +2040,8 @@
       "blurb": "A last-weekend-before-Christmas craft and vendor market in West St. Paul. Listed in Travel Manitoba's 2026 craft sale guide; check the organizer for hours.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Beer + Yoga Flow",
@@ -1922,7 +2055,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Christmas Carols & Duets with Rosemarie & George",
@@ -1937,7 +2071,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Christmas Kids Karaoke",
@@ -1951,7 +2086,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Christmas Paint & Matcha Night",
@@ -1965,7 +2101,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Create and Connect Crafts",
@@ -1979,7 +2116,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Hotel California",
@@ -1993,7 +2131,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Jets vs. Dallas Stars (Sunday)",
@@ -2007,7 +2146,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Jugmas",
@@ -2021,7 +2161,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Lorcana World Championship Infinity Tournament",
@@ -2035,7 +2176,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Northshore w/ Rivers",
@@ -2049,7 +2191,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Nutcracker Prince's Royal Tea Party",
@@ -2064,7 +2207,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "shmani",
@@ -2078,7 +2222,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Sing-a-Long with Santa",
@@ -2093,7 +2238,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Skate with Santa",
@@ -2107,7 +2253,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Sleigh, Queen! A Christmas Drag Brunch",
@@ -2121,7 +2268,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Sunday Afternoon Commander",
@@ -2133,7 +2281,8 @@
       "blurb": "Weekly casual Magic: The Gathering Commander games in pods of four. Bring friends or get matched with new players, for friendly or more competitive play.",
       "tags": [],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "The Jazz Room: Holiday Special",
@@ -2147,7 +2296,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The New Standard with Alabaster",
@@ -2161,7 +2311,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Winnipeg Christmas Bird Count",
@@ -2175,7 +2326,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Breakfast with Santa",
@@ -2190,7 +2342,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Babysitters Club at the Library",
@@ -2205,7 +2358,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Family Stay and Play",
@@ -2220,7 +2374,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "FortWhyte Winter Camp",
@@ -2235,7 +2390,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Free Holiday Public Skating",
@@ -2250,7 +2406,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "sky"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Full Moon Ceremony",
@@ -2262,7 +2419,8 @@
       "blurb": "The Women's Health Clinic's monthly outdoor ceremony, falling this time on the winter solstice, with teachings on feminine energy and Grandmother Moon. Open to all; bring an outdoor chair, blankets, rattles or drums, and a water container if you'd like to take water home.",
       "tags": [],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Longest Night Run",
@@ -2274,7 +2432,8 @@
       "blurb": "An overnight community vigil on the winter solstice. People run, walk or trike from sunset to sunrise to honour those lost and those going through a hard season. Proceeds go to Eden Mental Health Services, Agape House and Steinbach Family Resource Centre. Register on Race Roster.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Needle Felted Grinch",
@@ -2288,7 +2447,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Skate with Santa",
@@ -2302,7 +2462,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Soot Sprite Card Making",
@@ -2317,7 +2478,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Trivia Night at Torque Brewing",
@@ -2331,7 +2493,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Under the \"C\"",
@@ -2346,7 +2509,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Winter Day Camps",
@@ -2361,7 +2525,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Winter Solstice Family Story Time",
@@ -2376,7 +2541,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Winter Zoo Camp",
@@ -2391,7 +2557,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "The Proper Pub Quiz",
@@ -2405,7 +2572,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Dinner and a Movie: Home Alone 2",
@@ -2420,7 +2588,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Family Art Afternoon",
@@ -2435,7 +2604,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Family Train Time",
@@ -2450,7 +2620,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Ho-Ho-Ho-Holiday Trivia",
@@ -2464,7 +2635,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "LEGO Challenge",
@@ -2479,7 +2651,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Solstice Ceremony and Teaching",
@@ -2491,7 +2664,8 @@
       "blurb": "Knowledge Keeper and Elder Cheryl Alexander leads a winter solstice teaching and ceremony, hosted by the Gaynor library and Huddle.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Sookram's Double Feature: Die Hard & The Fifth Element",
@@ -2505,7 +2679,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Spencer Adamus",
@@ -2519,7 +2694,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Winter Family Story Time",
@@ -2534,7 +2710,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "You Can See Everything",
@@ -2548,7 +2725,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Holiday Trivia Night",
@@ -2562,7 +2740,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Festivus in the Taproom",
@@ -2574,7 +2753,8 @@
       "blurb": "An alternative holiday party with extra-small-batch holiday beers that are only poured here and only while they last, plus the Feats of Strength and the Airing of Grievances.",
       "tags": [],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Jingles, Giggles, and Christmas Wiggles",
@@ -2589,7 +2769,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Killer Whale Tank",
@@ -2601,7 +2782,8 @@
       "blurb": "Killer Whale Tank plays the music of The Tragically Hip for a pre-Christmas singalong at the High & Lonesome Club.",
       "tags": [],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Marco Castillo",
@@ -2613,7 +2795,8 @@
       "blurb": "A pre-Christmas jazz set by Marco Castillo in Smith at Inn at The Forks. Runs 6:30 to 7:30 pm.",
       "tags": [],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Mundane Problems: Holiday Edition",
@@ -2627,7 +2810,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Spencer Adamus",
@@ -2641,7 +2825,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Star Wars X-Wing",
@@ -2655,7 +2840,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Kenora Festival of Lights",
@@ -2669,7 +2855,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Oblee Winnipeg: The Ultimate Dirty December Gbedu",
@@ -2683,7 +2870,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Spend Christmas Eve with OBLEE",
@@ -2697,7 +2885,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Christmas Dinner Buffet",
@@ -2712,7 +2901,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Arden Boxing Day Bonspiel",
@@ -2724,7 +2914,8 @@
       "blurb": "A one-day Boxing Day bonspiel in the small town of Arden for working off the holiday turkey on the ice.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "BOATS with Animal Teeth, Tired Cossack",
@@ -2738,7 +2929,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Boxing Day Xcess",
@@ -2752,7 +2944,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Boxing Day: Ready, Set, Race!",
@@ -2767,7 +2960,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Marshland Wonderland",
@@ -2782,7 +2976,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Promenade guidée du bison",
@@ -2796,7 +2991,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Super Troupers: The Songs of ABBA",
@@ -2810,7 +3006,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Dark 80's: Cave of Bats",
@@ -2824,7 +3021,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Naughty List: A Xmas Afterparty",
@@ -2838,7 +3036,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Third Annual Boxing Day Dance Party – ONE PRIME",
@@ -2852,7 +3051,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Brandon Wheat Kings vs. Regina Pats",
@@ -2867,7 +3067,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Canada Winter Games Selection Races",
@@ -2881,7 +3082,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "Lisa Bell",
@@ -2895,7 +3097,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "rapids"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Marco Roberto",
@@ -2909,7 +3112,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Old Time Country Dance - Formal",
@@ -2924,7 +3128,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Winter Break in the Hangar",
@@ -2939,7 +3144,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "D&D Winter Camp for Middle Schoolers",
@@ -2954,7 +3160,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "ripples"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Dinner with Your Muslim Neighbours",
@@ -2969,7 +3176,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "FortWhyte Winter Camp (Week 2)",
@@ -2984,7 +3192,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Monthly Cribbage Tournament",
@@ -2996,7 +3205,8 @@
       "blurb": "Drop-in cribbage with best-of-three matches (a skunk counts as two wins). Rounds are set by turnout.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Wesmen Classic",
@@ -3011,7 +3221,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Winnipeg Jets vs. San Jose Sharks",
@@ -3025,7 +3236,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Winter Day Camp",
@@ -3040,7 +3252,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Dino Archie",
@@ -3054,7 +3267,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "ElRoy Blue",
@@ -3066,7 +3280,8 @@
       "blurb": "An early start on NYE: the 10-piece ElRoy Blue band, with four horns, plays Steely Dan, Chicago, Huey Lewis and more. The lineup includes Karly Epp and Jennifer Hanson.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Family Fun Afternoon",
@@ -3081,7 +3296,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "LEGO at the Library",
@@ -3096,7 +3312,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Manitoba Moose vs. Abbotsford Canucks",
@@ -3111,7 +3328,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Minecraft Poster Creation",
@@ -3126,7 +3344,8 @@
         "fam"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "New Year's Eve Trivia Night",
@@ -3140,7 +3359,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "confluence"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Rumor's NYE Special",
@@ -3154,7 +3374,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Winnipeg Singles Comedy Night",
@@ -3168,7 +3389,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Family Engineering Fun",
@@ -3183,7 +3405,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Karly Epp with Karl Kohut",
@@ -3195,7 +3418,8 @@
       "blurb": "Vocalist Karly Epp and bassist Karl Kohut play a duo jazz set at Smith, Inn at The Forks, the day before New Year's Eve. Runs 5:30 to 7:30 pm.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Loving Vincent Screening",
@@ -3207,7 +3431,8 @@
       "blurb": "A WAG Wednesday Nights screening of Loving Vincent, the fully hand-painted feature film about Van Gogh.",
       "tags": [],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "New Year's Eve Eve with The Windups",
@@ -3221,7 +3446,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Sea Shanty Singalong",
@@ -3235,7 +3461,8 @@
         "free"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Tea Light Lanterns",
@@ -3250,7 +3477,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "The Princess Proms Concert",
@@ -3265,7 +3493,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "deep"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "Trooper",
@@ -3279,7 +3508,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "All Night Fiesta",
@@ -3293,7 +3523,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Amarula with Ethan J. Wiebe and Blood Vivienne",
@@ -3307,7 +3538,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Champagne Supernova",
@@ -3321,7 +3553,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Dr. Rocktopus",
@@ -3333,7 +3566,8 @@
       "blurb": "Winnipeg party-rock cover band Dr. Rocktopus plays New Year's Eve at the Toad in Osborne Village. Ticket details not yet posted.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Funky Miracles NYE",
@@ -3347,7 +3581,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Golden Countdown",
@@ -3361,7 +3596,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Harlequin",
@@ -3375,7 +3611,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Interlake Brewing NYE Dinner & Party",
@@ -3389,7 +3626,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Irvin Miller Band",
@@ -3403,7 +3641,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Manitoba Moose vs. Abbotsford Canucks",
@@ -3418,7 +3657,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "New Year's Eve 2027",
@@ -3433,7 +3673,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Night Magic: Studio 54 NYE",
@@ -3447,7 +3688,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "NYE at Asessippi",
@@ -3462,7 +3704,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "sky",
+      "vibe": "sky"
     },
     {
       "title": "NYE at Sidestage w/ Vapour Trails",
@@ -3476,7 +3719,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "NYE at the Leaf",
@@ -3490,7 +3734,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "NYE Countdown Party",
@@ -3504,7 +3749,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "NYE Gala at Rumor's",
@@ -3518,7 +3764,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "deep",
+      "vibe": "deep"
     },
     {
       "title": "NYE Games & Glam",
@@ -3532,7 +3779,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "NYE Rave Crawl",
@@ -3546,7 +3794,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "NYE Seafood Boil",
@@ -3560,7 +3809,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "NYE Wine Tasting + Karaoke",
@@ -3574,7 +3824,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "NYE with CRUSH",
@@ -3588,7 +3839,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Promenade Brasserie NYE Prix Fixe",
@@ -3602,7 +3854,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Pure Elegance: The NYE Affair",
@@ -3616,7 +3869,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Rockbuster",
@@ -3628,7 +3882,8 @@
       "blurb": "Rockbuster plays New Year's Eve at the Exchange District pub.",
       "tags": [],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Saint Whiskey with Simon and The Sunburns and Mitchell Makoons",
@@ -3642,7 +3897,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Streetheart",
@@ -3656,7 +3912,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "The Countdown Crawl",
@@ -3670,7 +3927,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Top Hats and Tiaras (Noon Year's)",
@@ -3685,7 +3943,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "ripples",
+      "vibe": "ripples"
     },
     {
       "title": "Winnipeg's Biggest NYE Party",
@@ -3699,7 +3958,8 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "rapids",
+      "vibe": "rapids"
     },
     {
       "title": "Zabawa Sylwestrowa",
@@ -3713,7 +3973,8 @@
         "tix"
       ],
       "sellout": false,
-      "stream": "horizon"
+      "stream": "confluence",
+      "vibe": "confluence"
     },
     {
       "title": "Winnipeg Jets AA Showdown",
@@ -3727,7 +3988,8 @@
         "fam"
       ],
       "sellout": false,
-      "stream": "roar"
+      "stream": "roar",
+      "vibe": "roar"
     },
     {
       "title": "Arden Men's Bonspiel",
