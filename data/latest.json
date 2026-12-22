@@ -1,409 +1,31 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "window": {
-    "start": "2026-12-21",
-    "end": "2027-01-04",
-    "label": "December 21, 2026 – January 4, 2027"
+    "start": "2026-12-22",
+    "end": "2027-01-05",
+    "label": "December 22, 2026 – January 5, 2027"
   },
   "headwaters": [
     {
       "theme": "f1",
       "tag": "Holiday lights",
-      "title": "Zoo Lights",
-      "meta": "Dec 20 – Jan 3 · Assiniboine Park Zoo",
-      "blurb": "An after-dark walk through the zoo with millions of lights, carolers, fire pits and Thomas Dambo's giant reclaimed-material trolls. Open nightly through Jan 3 except Dec 24-25. Timed tickets are about $18 + GST (2 and under free).",
+      "title": "Zoo Lights & TROLLS",
+      "meta": "Through Jan 3 · Assiniboine Park Zoo",
+      "blurb": "Millions of lights fill the zoo at night, and Thomas Dambo's giant recycled-wood trolls stand along the paths. It's their first visit to Canada. Open nightly except Dec 24–25. Timed tickets are $18 + GST, and kids 2 and under are free.",
       "url": "https://www.assiniboinepark.ca/events/zoolights",
-      "cta": "Book a time slot →"
+      "cta": "Book a timed entry →"
     },
     {
       "theme": "f2",
-      "tag": "Drive-through",
-      "title": "Canad Inns Winter Wonderland",
-      "meta": "Through Jan 2 · Red River Exhibition Park",
-      "blurb": "A 3.1 km drive-through route with over two million lights, pond skating and free hayrides on weekends. $30 per vehicle; closed Dec 25.",
-      "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
-      "cta": "Plan your drive →"
+      "tag": "Holiday classic",
+      "title": "RWB's Nutcracker",
+      "meta": "Dec 22–27 · Centennial Concert Hall",
+      "blurb": "The Royal Winnipeg Ballet's hometown holiday tradition, with WSO musicians playing Tchaikovsky's score live. Final shows are Dec 22, 23, 26 and 27.",
+      "url": "https://www.rwb.org/performance/nutcracker-2026/",
+      "cta": "Get tickets →"
     }
   ],
   "events": [
-    {
-      "title": "Babysitters Club at the Library",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "6:00 PM - 7:00 PM",
-      "venue": "St. John's Library",
-      "url": "https://wpl.libcal.com/event/4081632",
-      "blurb": "Trivia, quizzes and a craft inspired by Ann M. Martin's Baby-Sitters Club books, for ages 9-12. Registration is required.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "Family Stay and Play",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "11 a.m.",
-      "venue": "Henderson Library",
-      "url": "https://wpl.libcal.com/event/4094930",
-      "blurb": "A casual first-day-of-winter-break drop-in where kids play with library books and toys while caregivers connect. It's free.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "FortWhyte Winter Camp",
-      "date": "Dec 21-23, 28-30",
-      "dateISO": "2026-12-21",
-      "time": "9:00 AM - 5:00 PM",
-      "venue": "FortWhyte Alive (1961 McCreary Rd)",
-      "url": "https://www.fortwhyte.org/families/day-camp/winter-camp/",
-      "blurb": "A winter break day camp for kids 6-11 focused on how plants and animals survive the cold season.",
-      "tags": [
-        "fam",
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "Free Holiday Public Skating",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "11:00 AM – 1:00 PM",
-      "venue": "Ab McDonald Arena, 2055 Ness Ave",
-      "url": "https://www.winnipeg.ca/page-alert/holiday-free-public-skate-alert",
-      "blurb": "Free indoor holiday skating from the City of Winnipeg, with no pre-registration needed. It repeats Mon Dec 28 at the same time. Holiday casual ice can also be booked here Dec 27–30.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "sky",
-      "vibe": "sky"
-    },
-    {
-      "title": "Full Moon Ceremony",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "5:00 PM",
-      "venue": "Oodena Celebration Circle, The Forks",
-      "url": "https://www.theforks.com/events/calendar-of-events/event/1334",
-      "blurb": "The Women's Health Clinic's monthly outdoor ceremony, falling this time on the winter solstice, with teachings on feminine energy and Grandmother Moon. Open to all; bring an outdoor chair, blankets, rattles or drums, and a water container if you'd like to take water home.",
-      "tags": [],
-      "sellout": false,
-      "stream": "deep",
-      "vibe": "deep"
-    },
-    {
-      "title": "Longest Night Run",
-      "date": "Dec 21-22",
-      "dateISO": "2026-12-21",
-      "time": "5:29 pm Dec 21 to 9:21 am Dec 22",
-      "venue": "Southeast Event Centre, 321 Elmdale St, Steinbach",
-      "url": "https://longestnightrun.com",
-      "blurb": "An overnight community vigil on the winter solstice. People run, walk or trike from sunset to sunrise to honour those lost and those going through a hard season. Proceeds go to Eden Mental Health Services, Agape House and Steinbach Family Resource Centre. Register on Race Roster.",
-      "tags": [],
-      "sellout": false,
-      "stream": "sky",
-      "vibe": "sky"
-    },
-    {
-      "title": "Needle Felted Grinch",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "6:30–8:30 pm",
-      "venue": "Cartizan Studio, The Forks Market, 25 Forks Market Rd",
-      "url": "https://creativemanitoba.ca/event/needle-felted-grinch/",
-      "blurb": "A beginner-friendly needle-felting class: leave with a 5-inch wool Grinch for the holidays. All materials included. $50.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep",
-      "vibe": "deep"
-    },
-    {
-      "title": "Skate with Santa",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "6:00-7:45 PM",
-      "venue": "Selkirk Rec Complex, 180 Easton Dr, Selkirk",
-      "url": "https://www.redrivernorthtourism.com/events/skate-with-santa-3",
-      "blurb": "Santa takes to the ice at Selkirk's rec centre, with a photo booth for holiday family pictures. Drop-in at regular public skate rates.",
-      "tags": [
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "sky",
-      "vibe": "sky"
-    },
-    {
-      "title": "Soot Sprite Card Making",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "2 - 3:30 PM",
-      "venue": "St. James-Assiniboia Library",
-      "url": "https://wpl.libcal.com/event/4081679",
-      "blurb": "A winter-break craft for ages 9-12: make giftable cards starring tiny fuzzy characters inspired by Studio Ghibli's soot sprites. All materials provided; free, registration required.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "Trivia Night at Torque Brewing",
-      "date": "Mondays through Mar 22",
-      "dateISO": "2026-12-21",
-      "time": "7:00 PM",
-      "venue": "Torque Brewing (830 King Edward St)",
-      "url": "https://oazis.app/evenements/trivia-night-at-torque-brewing",
-      "blurb": "Weekly pub-style trivia night hosted at the taproom, running every Monday into spring.",
-      "tags": [
-        "free"
-      ],
-      "sellout": false,
-      "stream": "confluence",
-      "vibe": "confluence"
-    },
-    {
-      "title": "Under the \"C\"",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "10:30 am",
-      "venue": "Louis Riel Library",
-      "url": "https://wpl.libcal.com/event/4091007",
-      "blurb": "A free winter-break story time that celebrates C words (not just cookie) with stories, rhymes and a craft. For ages 3-5 with a caregiver.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "Winter Day Camps",
-      "date": "Dec 21-23 & 28-30",
-      "dateISO": "2026-12-21",
-      "time": "All day",
-      "venue": "Manitoba Children's Museum, The Forks",
-      "url": "https://childrensmuseum.com/feature_event/winter-day-camps/",
-      "blurb": "Winter-break day camps for ages 5-10, including a visit to the Eaton's Fairytale Vignettes. Availability is limited; register ahead.",
-      "tags": [
-        "fam",
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "Winter Solstice Family Story Time",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "10:30 AM",
-      "venue": "Henderson Library",
-      "url": "https://wpl.libcal.com/event/4094946",
-      "blurb": "A bilingual French/English story time to mark the winter solstice (L'heure du conte en famille du solstice d'hiver). Free.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "Winter Zoo Camp",
-      "date": "Dec 21-30",
-      "dateISO": "2026-12-21",
-      "time": "Drop-off 8-9 AM, pickup 4-5 PM",
-      "venue": "Assiniboine Park Zoo, 54 Zoo Dr (Special Events Entrance)",
-      "url": "https://www.assiniboinepark.ca/programs-and-tours/camp",
-      "blurb": "Winter-break day camps for kids in grades 1-6, each day with its own theme, including Titans of the Tundra, Winter Zoolympics and Polar Bear Palooza. Camps run Dec 21-23 and Dec 28-30 and cost $63 per day, so register early.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": true,
-      "stream": "ripples",
-      "vibe": "ripples"
-    },
-    {
-      "title": "The Proper Pub Quiz",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "7:00 PM",
-      "venue": "The Nob, St. Norbert Hotel, 3540 Pembina Hwy",
-      "url": "https://allevents.in/winnipeg/the-proper-pub-quiz-at-the-nob-st-norbert-hotel-free-trivia-night/200031299766047",
-      "blurb": "A free Monday-night pub quiz at the Nob in St. Norbert, with six rounds covering general knowledge, pop culture, music and pictures, and prizes for the top teams. It is listed through Feb 1, 2027; arrive early to get a table.",
-      "tags": [
-        "free"
-      ],
-      "sellout": false,
-      "stream": "deep",
-      "vibe": "deep"
-    },
-    {
-      "title": "Binge Thinkers Weekly Trivia Night",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "7:30 PM",
-      "venue": "X-Cues Cafe & Lounge, 551 Sargent Ave",
-      "url": "https://allevents.in/winnipeg/binge-thinkers-weekly-trivia-night-at-x-cues/10000883361587287",
-      "blurb": "Free weekly multimedia trivia with audio and video rounds. It moved here after the Good Will Social Club closed. Come solo or with a team, and call 204-783-4137 to reserve. The current listing's last date is Mon Dec 28.",
-      "tags": [
-        "free"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "Nutcracker",
-      "date": "Dec 21-27",
-      "dateISO": "2026-12-21",
-      "time": "6:30pm (1:00pm matinees Dec 23, 26, 27)",
-      "venue": "Centennial Concert Hall, 555 Main St",
-      "url": "https://www.rwb.org/performance/nutcracker-2026/",
-      "blurb": "Canada's Royal Winnipeg Ballet performs its holiday Nutcracker. Remaining shows are Dec 21-23 and Dec 26-27, with no performances Dec 24-25. Tickets from $45; the show runs 2 hrs 5 min.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": true,
-      "stream": "deep"
-    },
-    {
-      "title": "Munschbusters!",
-      "date": "Through Jan 3",
-      "dateISO": "2026-12-21",
-      "time": "Multiple shows daily",
-      "venue": "Prairie Theatre Exchange, 3rd Floor Portage Place, 393 Portage Ave",
-      "url": "https://www.pte.mb.ca/munschbusters",
-      "blurb": "PTE's 50-minute holiday show, adapted by Debbie Patterson, stages Robert Munsch favourites like Alligator Baby, Mud Puddle and The Boy in the Drawer. It's for ages 3+ and runs until Jan 3. Tickets are $15.50 for kids, or $65 for a family 4-pack.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Seussical",
-      "date": "Dec 21-23",
-      "dateISO": "2026-12-21",
-      "time": "",
-      "venue": "Manitoba Theatre for Young People, 2 Forks Market Rd",
-      "url": "https://mtyp.ca/on-stage/seussical",
-      "blurb": "MTYP's holiday musical brings Horton, the Cat in the Hat and the Whos of Whoville to the stage, with a final run ending Dec 23. Recommended for ages 4+. It runs about 75 minutes with a stand-and-stretch break, and tickets are $26-36.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Ningiukulu Teevee: Stories from the Arctic",
-      "date": "Through Dec 31",
-      "dateISO": "2026-12-21",
-      "time": "Wed-Sun 11am-5pm",
-      "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
-      "url": "https://www.wag.ca/exhibitions/ningiukulu-teevee/",
-      "blurb": "The final days of WAG-Qaumajuq's show of Cape Dorset artist Ningiukulu Teevee's drawings and prints, which tell Inuit legends and everyday Arctic life with humour. It closes Dec 31.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
-    },
-    {
-      "title": "Zoo Lights",
-      "date": "Through Jan 3",
-      "dateISO": "2026-12-21",
-      "time": "5:00–10:00 PM (last entry 9:00 PM)",
-      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
-      "url": "https://www.assiniboinepark.ca/events/zoolights",
-      "blurb": "The zoo's holiday light walk has a new feature this year: Thomas Dambo's giant reclaimed-wood TROLLS: Save the Humans, making their first Canadian appearance along the glowing paths. It runs through January 3 ($18 + GST, kids 2 and under free) and is cancelled only in extreme weather.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Canad Inns Winter Wonderland",
-      "date": "Through Jan 2",
-      "dateISO": "2026-12-21",
-      "time": "6:00pm-10:00pm",
-      "venue": "Red River Exhibition Park, 3977 Portage Ave",
-      "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
-      "blurb": "A 3.1 km drive-through light show with more than two million lights, a 90-foot LED tree, pond skating and food trucks. Free horse-drawn hayrides run Fri-Sun and on New Year's Eve. $30 per vehicle; closed Dec 25.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "The Magic of Christmas",
-      "date": "Through Jan 3",
-      "dateISO": "2026-12-21",
-      "time": "6:00pm-10:00pm",
-      "venue": "Deer Meadow Farms, 21155 Springfield Rd, Springfield",
-      "url": "https://www.deermeadowfarms.com/the-magic-of-christmas",
-      "blurb": "A drive-through light show across an 80-acre farm and forest just outside the city, with two light tunnels, a candy store and firepits for s'mores. $27 per vehicle online ($28 at the gate); open nightly except Christmas Day.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Linden Lights",
-      "date": "Through Dec 27",
-      "dateISO": "2026-12-21",
-      "time": "About 5:00–10:00 PM nightly",
-      "venue": "Lindenwoods, southwest Winnipeg",
-      "url": "https://www.facebook.com/share/p/1EJ34xZGEE/",
-      "blurb": "Lindenwoods neighbours light up their homes and yards for a free neighbourhood Christmas lights stroll or slow drive.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "How the Grinch Stole Christmas",
-      "date": "Dec 21",
-      "dateISO": "2026-12-21",
-      "time": "2:00 PM",
-      "venue": "Burton Cummings Community Centre, 960 Arlington St",
-      "url": "https://www.facebook.com/share/p/1Cv3daHcv2/",
-      "blurb": "A free family movie matinee of the holiday classic during the first week of winter break.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
     {
       "title": "Dinner and a Movie: Home Alone 2",
       "date": "Dec 22",
@@ -609,6 +231,138 @@
       "venue": "Manitoba Electrical Museum, 680 Harrow St",
       "url": "https://www.memec.ca/event-details/watt-a-season",
       "blurb": "Holiday-break drop-in afternoons at the Manitoba Electrical Museum. Admission is $7 for adults and youth, $6 for seniors, and free for kids 5 and under.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Nutcracker",
+      "date": "Dec 22-27",
+      "dateISO": "2026-12-22",
+      "time": "6:30 PM (1:00 PM matinees Dec 23, 26, 27)",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "url": "https://www.rwb.org/performance/nutcracker-2026/",
+      "blurb": "Royal Winnipeg Ballet's holiday classic, with Tchaikovsky's score played live by WSO musicians and conducted by Monica Chen. Remaining shows are Dec 22, 23, 26 and 27. The run ends Dec 27, there are no shows Dec 24-25, and tickets start at $45.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "Munschbusters!",
+      "date": "Through Jan 3",
+      "dateISO": "2026-12-22",
+      "time": "Matinees and select evenings",
+      "venue": "Prairie Theatre Exchange, 3rd Floor Portage Place, 393 Portage Ave",
+      "url": "https://www.pte.mb.ca/munschbusters",
+      "blurb": "Robert Munsch favourites like Alligator Baby, Mud Puddle and The Boy in the Drawer come to life in a 50-minute show for ages 3+. Pyjama Party shows are Jan 2 at 7 pm and Jan 3 at 1 pm, and Jan 2 at 3 pm is ASL-interpreted and relaxed. Tickets are $15.50 for kids or $65 for a family 4-pack. Runs to Jan 3, with no shows Dec 24–25 or Dec 31–Jan 1.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Ukrainian Voice: A Legacy Mosaic",
+      "date": "Through Mar 31",
+      "dateISO": "2026-12-22",
+      "time": "Tue–Sat 11am–4pm",
+      "venue": "Oseredok Ukrainian Cultural & Educational Centre, 184 Alexander Ave E",
+      "url": "https://oseredok.ca/ukrainian-voice-a-legacy-mosaic/",
+      "blurb": "Oseredok's exhibition on the legacy of the Ukrainian Voice newspaper and Ukrainian-Canadian life on the Prairies, running through March 31, 2027. It's a good way into the culture ahead of Ukrainian Christmas (Jan 7) and Malanka season.",
+      "tags": [
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "O. Koshetz Choir 80th Anniversary Exhibit",
+      "date": "Through Dec 30",
+      "dateISO": "2026-12-22",
+      "time": "Tue–Sat 11am–4pm",
+      "venue": "Oseredok Ukrainian Cultural & Educational Centre, 184 Alexander Ave E",
+      "url": "https://oseredok.ca/whats-on-calendar/",
+      "blurb": "Oseredok's exhibit marking 80 years of Winnipeg's O. Koshetz Choir, a pillar of the city's Ukrainian choral and carolling tradition. Closes December 30.",
+      "tags": [
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "Seussical",
+      "date": "Through Dec 30",
+      "dateISO": "2026-12-22",
+      "time": "12 pm & 4 pm (Dec 30: 12 pm only)",
+      "venue": "Manitoba Theatre for Young People, 2 Forks Market Rd",
+      "url": "https://mtyp.ca/seussical/",
+      "blurb": "MTYP's holiday musical brings Dr. Seuss characters to life in a story about friendship, loyalty and believing in yourself. Recommended for ages 4+ and runs about 75 minutes. Shows run Dec 22–23 and Dec 27–30, with no shows Dec 24–26.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Zoo Lights",
+      "date": "Through Jan 3",
+      "dateISO": "2026-12-22",
+      "time": "5–10 pm (last entry 9 pm)",
+      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+      "url": "https://www.assiniboinepark.ca/events/zoolights",
+      "blurb": "Millions of lights fill the zoo at night, with carolers, Santa visits, hot chocolate by the fire, and Thomas Dambo's giant TROLLS: Save the Humans sculptures. Open Dec 22–23, Dec 26–31 and Jan 1–3. Timed tickets are $18 + GST for ages 3+, and kids 2 and under are free.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Eaton's Fairytale Vignettes",
+      "date": "Through Jan 3",
+      "dateISO": "2026-12-22",
+      "time": "Museum hours",
+      "venue": "Manitoba Children's Museum, The Forks",
+      "url": "https://childrensmuseum.com/exhibit/eatons-fairytale-vignettes/",
+      "blurb": "The vintage animated fairytale displays from the old Eaton's store windows are back at the Children's Museum for the holidays. The museum runs extended winter-holiday hours through Jan 3, and the display is included with admission.",
+      "tags": [
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "TROLLS: Save the Humans",
+      "date": "Through Feb 13",
+      "dateISO": "2026-12-22",
+      "time": "",
+      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+      "url": "https://www.assiniboinepark.ca/trolls",
+      "blurb": "Six huge troll sculptures by Danish artist Thomas Dambo, made from reclaimed materials, on their first visit to Canada. They're outdoors at the Zoo until February 13, 2027, and kids can touch, hug and sit on them.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Canad Inns Winter Wonderland",
+      "date": "Through Jan 2",
+      "dateISO": "2026-12-22",
+      "time": "6:00 pm – 10:00 pm",
+      "venue": "Red River Exhibition Park (West Gate), 3977 Portage Ave",
+      "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
+      "blurb": "A 3.1 km drive-through route with more than two million lights, a 90-foot LED tree, pond skating and weekend horse-drawn hayrides. It runs nightly until Jan 2, except Christmas Day. Entry is $30 per vehicle for up to 7 people.",
       "tags": [
         "tix",
         "fam"
@@ -1366,6 +1120,20 @@
       "sellout": false,
       "stream": "deep",
       "vibe": "deep"
+    },
+    {
+      "title": "Maro Matcha Pop-Up",
+      "date": "Dec 29-Jan 2",
+      "dateISO": "2026-12-29",
+      "time": "10:00 AM – 8:00 PM",
+      "venue": "The Forks Market (Unit 133), 1 Forks Market Rd",
+      "url": "https://www.theforks.com/events/calendar-of-events/event/1337",
+      "blurb": "Maro Matcha sets up shop at The Forks Market over the holiday week with freshly whisked matcha drinks, plus matcha and hojicha powders to take home. Runs through Jan 2.",
+      "tags": [
+        "free"
+      ],
+      "sellout": false,
+      "stream": "confluence"
     },
     {
       "title": "Family Engineering Fun",
@@ -2429,6 +2197,20 @@
       "stream": "horizon"
     },
     {
+      "title": "Trivia Night",
+      "date": "Jan 5",
+      "dateISO": "2027-01-05",
+      "time": "7:00 PM - 9:00 PM",
+      "venue": "Across the Board Game Café, 211 Bannatyne Ave",
+      "url": "https://acrosstheboardcafe.com/event/trivia-night-35/",
+      "blurb": "Weekly general-knowledge trivia: teams of up to six play five rounds for a prize. $15.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "confluence"
+    },
+    {
       "title": "Eco-Drinks",
       "date": "Jan 6",
       "dateISO": "2027-01-06",
@@ -2463,6 +2245,20 @@
       "url": "https://www.wag.ca/events/",
       "blurb": "A WAG Wednesday Night of board games and friendly competition, hosted with Across the Board Game Café, while the galleries stay open late.",
       "tags": [],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "New Friend Night!",
+      "date": "Jan 6",
+      "dateISO": "2027-01-06",
+      "time": "6:30 PM - 8:30 PM",
+      "venue": "Across the Board Game Café, 211 Bannatyne Ave",
+      "url": "https://acrosstheboardcafe.com/event/new-friend-night-7/",
+      "blurb": "A host runs group board games so solo players and newcomers can meet people. Runs again Jan 24. $12.",
+      "tags": [
+        "tix"
+      ],
       "sellout": false,
       "stream": "horizon"
     },
@@ -2567,8 +2363,8 @@
       "dateISO": "2027-01-08",
       "time": "6:30 PM",
       "venue": "Crescent Arts Centre, 525 Wardlaw Ave",
-      "url": "https://www.winnipeg-theatre.com/shows/crescent-arts-centre/candlelight-coldplay-ed-sheeran",
-      "blurb": "Fever's candlelit string quartet plays Coldplay and Ed Sheeran hits in the Crescent Arts Centre sanctuary. These shows tend to sell out.",
+      "url": "https://allevents.in/winnipeg/candlelight-featuring-vivaldis-seasons-and-more/2700030266990206",
+      "blurb": "A string ensemble plays Vivaldi's Four Seasons and other classical favourites by candlelight in the Crescent Arts Centre sanctuary. More dates follow through Feb 12.",
       "tags": [
         "tix"
       ],
@@ -2960,6 +2756,21 @@
       "stream": "horizon"
     },
     {
+      "title": "St. Norbert Farmers' Market Winter Saturdays",
+      "date": "Jan 9",
+      "dateISO": "2027-01-09",
+      "time": "10:00 AM – 2:00 PM",
+      "venue": "St. Norbert Farmers' Market, 3514 Pembina Hwy",
+      "url": "https://stnorbertfarmersmarket.ca/",
+      "blurb": "The indoor winter market returns for regular Saturdays after the holiday break (and the Jan 2 Youth-Led Market), with local meat, baking, preserves and crafts. It runs every Saturday through May 15.",
+      "tags": [
+        "free",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
       "title": "Borealis Beading Circle",
       "date": "Jan 10",
       "dateISO": "2027-01-10",
@@ -3226,6 +3037,20 @@
       "stream": "horizon"
     },
     {
+      "title": "Blood on the Clocktower",
+      "date": "Jan 12",
+      "dateISO": "2027-01-12",
+      "time": "6:30 PM - 10:00 PM",
+      "venue": "Across the Board Game Café, 211 Bannatyne Ave",
+      "url": "https://acrosstheboardcafe.com/event/blood-on-the-clocktower-36/",
+      "blurb": "A beginner-friendly social deduction game where the townsfolk hunt for a hidden demon. An intermediate session follows on Jan 27. $20.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
       "title": "Intrepid",
       "date": "Jan 13 - Feb 6",
       "dateISO": "2027-01-13",
@@ -3250,6 +3075,20 @@
       "tags": [
         "tix",
         "fam"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "The Amazing PUZZLE Race",
+      "date": "Jan 13",
+      "dateISO": "2027-01-13",
+      "time": "7:00 PM - 9:00 PM (registration 6:30 PM)",
+      "venue": "Across the Board Game Café, 211 Bannatyne Ave",
+      "url": "https://acrosstheboardcafe.com/event/the-amazing-puzzle-race-39/",
+      "blurb": "Teams of 3-4 race to finish the same 500-piece jigsaw first. $50 per person.",
+      "tags": [
+        "tix"
       ],
       "sellout": false,
       "stream": "horizon"
@@ -4067,6 +3906,20 @@
       "stream": "horizon"
     },
     {
+      "title": "Video Game Trivia Night",
+      "date": "Jan 19",
+      "dateISO": "2027-01-19",
+      "time": "7:00 PM - 9:00 PM",
+      "venue": "Across the Board Game Café, 211 Bannatyne Ave",
+      "url": "https://acrosstheboardcafe.com/event/video-game-trivia-night/",
+      "blurb": "Five rounds of video game trivia on characters, franchises and game music, for teams of up to six. $15.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
       "title": "Chad VanGaalen with pure pulp",
       "date": "Jan 20",
       "dateISO": "2027-01-20",
@@ -4436,10 +4289,10 @@
       "title": "Reuben and the Dark",
       "date": "Jan 22",
       "dateISO": "2027-01-22",
-      "time": "8 PM",
+      "time": "Doors 7:00 PM; Federal Lights 8:00 PM, Reuben and the Dark 9:00 PM",
       "venue": "Park Theatre",
-      "url": "https://myparktheatre.com/tm-event/reuben-and-the-dark-live-in-winnipeg-presented-by-real-love-winnipeg/",
-      "blurb": "Calgary's cinematic indie-folk outfit Reuben and the Dark plays the Park Theatre, presented by Real Love Winnipeg.",
+      "url": "https://www.winterruptionwpg.ca/schedule",
+      "blurb": "Winterruption 2027 show: the Calgary-born indie-folk band Reuben and the Dark headlines the Park Theatre, with Winnipeg's Federal Lights opening.",
       "tags": [
         "tix"
       ],
@@ -4512,6 +4365,21 @@
       "blurb": "Andrew Haigh's new film opens its Winnipeg run.",
       "tags": [
         "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "Riverview Community Centre Winterfest",
+      "date": "Jan 22-31",
+      "dateISO": "2027-01-22",
+      "time": "",
+      "venue": "Riverview Community Centre, 90 Ashland Ave",
+      "url": "https://riverviewcc.ca/winterfest/",
+      "blurb": "Riverview's yearly neighbourhood winter festival runs for ten days with outdoor hockey, family skating, skiing, movie nights and live music. The Frostbite River Run (Jan 24) and the Riverview 4x4 Classic (Jan 29–30) are part of it. Many activities are free, and the full 2027 program is still being confirmed.",
+      "tags": [
+        "free",
+        "fam"
       ],
       "sellout": false,
       "stream": "horizon"
@@ -4843,12 +4711,12 @@
     },
     {
       "title": "Bill Callahan",
-      "date": "Jan 24-25",
+      "date": "Jan 24",
       "dateISO": "2027-01-24",
-      "time": "",
+      "time": "Doors 6:15 PM; Keri Latimer 7:00 PM, Bill Callahan 8:00 PM",
       "venue": "West End Cultural Centre",
-      "url": "https://www.songkick.com/concerts/43459227-bill-callahan-at-west-end-cultural-centre",
-      "blurb": "Deadpan indie-folk great Bill Callahan plays two nights (Jan 24 and 25) at the WECC — a rare treat.",
+      "url": "https://www.winterruptionwpg.ca/schedule",
+      "blurb": "Bill Callahan, the singer-songwriter behind Smog, plays the Winterruption 2027 Sunday evening show, with Keri Latimer opening. A second WECC night follows on Jan 25.",
       "tags": [
         "tix"
       ],
@@ -4887,10 +4755,10 @@
       "title": "Nurse John",
       "date": "Jan 24",
       "dateISO": "2027-01-24",
-      "time": "7:00 pm",
+      "time": "7:00 pm & 9:30 pm",
       "venue": "Burton Cummings Theatre",
-      "url": "https://www.burtoncummingstheatre.ca/event/nurse-john/",
-      "blurb": "Nurse John, the nurse-turned-viral comic, brings his hospital-life stand-up to the Burton Cummings Theatre.",
+      "url": "https://www.burtoncummingstheatre.ca/events",
+      "blurb": "The viral nurse-turned-comedian plays two Sunday shows, at 7 pm and 9:30 pm. A second show was added because of demand.",
       "tags": [
         "tix"
       ],
@@ -5017,6 +4885,20 @@
       "venue": "Rumor's Restaurant & Comedy Club, 190-2025 Corydon Ave",
       "url": "https://www.rumorscomedyclub.com/events/1794448828659",
       "blurb": "Manitoba-raised clean comic Matt Falk headlines three nights at Rumor's.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "Um, Actually… Video Games!",
+      "date": "Jan 26",
+      "dateISO": "2027-01-26",
+      "time": "7:00 PM - 9:00 PM",
+      "venue": "Across the Board Game Café, 211 Bannatyne Ave",
+      "url": "https://acrosstheboardcafe.com/event/um-actually-video-games-atb-1/",
+      "blurb": "A pop-culture quiz all about video games, where teams race to spot and correct false statements. $15.",
       "tags": [
         "tix"
       ],
@@ -6593,6 +6475,20 @@
       "blurb": "International Winter Bike to Work Day began in Winnipeg in 2013 and falls on the second Friday of February. In past years Bike Winnipeg has run a group ride from The Forks and a coffee pit stop. Pledge at winterbiketoworkday.org.",
       "tags": [
         "free"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "Actif Epica",
+      "date": "Feb 12-14",
+      "dateISO": "2027-02-12",
+      "time": "",
+      "venue": "St. Pierre-Jolys (route through St. Malo and Niverville)",
+      "url": "https://actifepi.ca",
+      "blurb": "A self-supported winter ultra for runners and fat-bikers across southeastern Manitoba, with distances from 50 km up to 100 miles. Expect -30°C or colder. Registration closes Feb 1 (early-bird rate until Dec 31).",
+      "tags": [
+        "tix"
       ],
       "sellout": false,
       "stream": "horizon"
