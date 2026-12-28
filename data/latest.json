@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "window": {
-  "start": "2026-12-27",
-  "end": "2027-01-10",
-  "label": "December 27, 2026 – January 10, 2027"
+  "start": "2026-12-28",
+  "end": "2027-01-11",
+  "label": "December 28, 2026 – January 11, 2027"
  },
  "headwaters": [
   {
@@ -26,307 +26,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Bonfire Marshmallow Roast",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "12:00–3:00 PM",
-   "venue": "FortWhyte Alive, 1961 McCreary Rd",
-   "url": "https://www.fortwhyte.org/event/marshmallow-roast-2/2026-12-27/",
-   "blurb": "Warm up around an outdoor bonfire and roast marshmallows between winter walks. Included with regular FortWhyte admission (adults $13.50, kids $11.50).",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "sky"
-  },
-  {
-   "title": "Brandon Wheat Kings vs. Regina Pats",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "",
-   "venue": "Assiniboine Credit Union Place (Keystone Centre), Brandon",
-   "url": "https://www.oursportscentral.com/services/schedule/brandon-wheat-kings/t-1260",
-   "blurb": "A holiday-week game in the Wheat Kings–Pats rivalry; it's the Brandon half of a home-and-home, with Regina hosting on Dec 29.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "roar"
-  },
-  {
-   "title": "Canada Winter Games Selection Races",
-   "date": "Dec 27-28",
-   "dateISO": "2026-12-27",
-   "time": "Dec 27 8:00 am; Dec 28 5:00 pm",
-   "venue": "Venue TBD based on conditions (CCSAM)",
-   "url": "https://ccsam.ca/event/canada-winter-games-selection-races/",
-   "blurb": "Manitoba's top junior cross-country skiers race for spots on the Canada Winter Games team. The venue will be set closer to the date based on snow conditions, with December 29 held as a weather backup.",
-   "tags": [
-    "free"
-   ],
-   "sellout": false,
-   "stream": "sky"
-  },
-  {
-   "title": "Headingley Holiday Open House",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "1:00–4:00 PM",
-   "venue": "Headingley Heritage Centre, 5353 Portage Ave, Headingley",
-   "url": "https://www.jimsvintagegarages.ca/events",
-   "blurb": "A free holiday open house at the Headingley Heritage Centre, with complimentary hot chocolate.",
-   "tags": [
-    "free",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "confluence"
-  },
-  {
-   "title": "Hell Yeah Comedy",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "7:00 pm – 9:00 pm",
-   "venue": "Devil May Care Brewing Co., 155-A Fort St",
-   "url": "https://devilmaycarebrewing.com/event/hell-yeah-comedy-2/",
-   "blurb": "Devil May Care's weekly Sunday-night open-mic comedy in the taproom. Local comics try out new material while you work through a pint.",
-   "tags": [],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Lisa Bell",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "",
-   "venue": "Park Theatre, 698 Osborne St",
-   "url": "https://www.songkick.com/concerts/43559360-lisa-bell-at-park-theatre",
-   "blurb": "Winnipeg's Men In Cheap Suits play a big-band holiday show with special guest vocalist Lisa Bell. The show is billed as \"Men in Cheap Suits with Special Guest Lisa Bell.\"",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "rapids"
-  },
-  {
-   "title": "Marco Roberto",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "Doors 1:00 AM",
-   "venue": "296 McDermot Ave",
-   "url": "https://www.songkick.com/concerts/43546255-marco-roberto-at-296-mcdermot-ave",
-   "blurb": "Marco Roberto's first Winnipeg show, an after-hours set in the Exchange District. Tickets are $10 to $20 on Eventbrite, on sale from Dec 20.",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "rapids"
-  },
-  {
-   "title": "Old Time Country Dance - Formal",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "1:00-5:00 PM (lesson 1-2 PM)",
-   "venue": "Manitou Opera House, 325 Main St, Manitou",
-   "url": "https://www.travelmanitoba.com/events/old-time-country-dance-formal-2/",
-   "blurb": "The Fugitives play live for an afternoon of old-time country dancing in the historic Manitou Opera House, starting with a lesson. No partner needed; $20 adults, 17 and under free.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "rapids"
-  },
-  {
-   "title": "Winter Break in the Hangar",
-   "date": "Dec 27-Jan 2",
-   "dateISO": "2026-12-27",
-   "time": "Programs 10:00 AM-4:00 PM daily",
-   "venue": "Royal Aviation Museum of Western Canada, 2088 Wellington Ave",
-   "url": "https://www.royalaviationmuseum.com/event/winter-break-in-the-hangar/",
-   "blurb": "Daily hands-on winter break programs for families in the aviation museum's hangar, running through Jan 2, 2027.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "ripples"
-  },
-  {
-   "title": "Nutcracker",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "1:00 PM & 6:30 PM",
-   "venue": "Centennial Concert Hall, 555 Main St",
-   "url": "https://www.rwb.org/performance/nutcracker-2026/",
-   "blurb": "Final day of the Royal Winnipeg Ballet's beloved holiday Nutcracker home run, with matinee and evening curtains. About 2 hours with one intermission; tickets from $45.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Munschbusters!",
-   "date": "Through Jan 3",
-   "dateISO": "2026-12-27",
-   "time": "",
-   "venue": "Prairie Theatre Exchange, 3rd Floor Portage Place, 393 Portage Ave",
-   "url": "https://www.pte.mb.ca/performances/munschbusters",
-   "blurb": "PTE's holiday tradition: Debbie Patterson's 50-minute romp through Robert Munsch favourites like Alligator Baby and Mud Puddle, for ages 3+. Runs to Jan 3, with an audio-described show Dec 27 (3pm), ASL/relaxed show and pyjama parties Jan 2-3.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "ripples"
-  },
-  {
-   "title": "You Can See Everything",
-   "date": "Dec 27-Jan 3",
-   "dateISO": "2026-12-27",
-   "time": "3:30 PM & 7:00 PM (select dates)",
-   "venue": "Dave Barber Cinematheque, 100 Arthur St",
-   "url": "https://davebarbercinematheque.com/movies/you-can-see-everything/",
-   "blurb": "Lance Oppenheim and Nathan Fielder's 175-minute documentary following Elizabeth Holmes in the 34 days before her prison sentence began. Screens Dec 27, 29, 30 and Jan 2-3.",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Ningiukulu Teevee: Stories from the Arctic",
-   "date": "Through Jan 17",
-   "dateISO": "2026-12-27",
-   "time": "",
-   "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
-   "url": "https://www.wag.ca/exhibitions/ningiukulu-teevee/",
-   "blurb": "Last chance to see the Kinngait artist's vivid drawings and prints drawn from Inuit legends and everyday Arctic life. The exhibition closes Jan 17.",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Ryan Smoluk: Maze City",
-   "date": "Through May 3",
-   "dateISO": "2026-12-27",
-   "time": "",
-   "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
-   "url": "https://www.wag.ca/exhibitions/ryan-smoluk-maze-city/",
-   "blurb": "Winnipeg artist Ryan Smoluk's exhibition at WAG-Qaumajuq, on view through May 3, 2027.",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Zoo Lights",
-   "date": "Dec 27 – Jan 3",
-   "dateISO": "2026-12-27",
-   "time": "5:00 – 10:00 pm (last entry 9 pm)",
-   "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
-   "url": "https://www.assiniboinepark.ca/events/zoolights",
-   "blurb": "The Zoo's holiday light walk runs its final nights through Jan 3, with carolers, Santa, and fire pits serving hot chocolate. This year Thomas Dambo's giant recycled-wood trolls stand along the lit paths. Tickets are $18 + GST for ages 3 and up (kids 2 and under free) and are sold by date and time, so book online.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "ripples"
-  },
-  {
-   "title": "TROLLS: Save the Humans",
-   "date": "Through Feb 13",
-   "dateISO": "2026-12-27",
-   "time": "Zoo hours",
-   "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
-   "url": "https://www.assiniboinepark.ca/trolls",
-   "blurb": "Six giant troll sculptures by Danish artist Thomas Dambo, built from reclaimed materials, on their first visit to Canada. The outdoor trail stays at the Zoo until Feb 13, and kids can touch, hug and sit at the trolls' feet. Included with Zoo admission.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "ripples"
-  },
-  {
-   "title": "Canad Inns Winter Wonderland",
-   "date": "Through Jan 2",
-   "dateISO": "2026-12-27",
-   "time": "6:00–10:00 pm nightly",
-   "venue": "Red River Exhibition Park (West Gate), 3977 Portage Ave",
-   "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
-   "blurb": "Winnipeg's big drive-through holiday light show stays open nightly until Sat, Jan 2. It's $30 per car (up to 7 people); enter off Portage Ave via Festival Drive.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "ripples"
-  },
-  {
-   "title": "Cindy & The City",
-   "date": "Dec 27-Jan 3",
-   "dateISO": "2026-12-27",
-   "time": "3:00 PM (Dec 27, 31, Jan 3); 7:00 PM (Dec 28-30, Jan 2)",
-   "venue": "West End Cultural Centre, 586 Ellice Ave",
-   "url": "https://westendculturalcentre.thundertix.com/events/266874",
-   "blurb": "The 4th annual Sick + Twisted Holiday Panto. Sick and Twisted Theatre's irreverent all-ages holiday panto runs through Jan 3 as a relaxed performance. Dec 30 and Jan 2 shows are ASL-interpreted with audio description, and tickets are $10-30 or pay-what-you-can.",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Dune: Part Three",
-   "date": "Dec 27-31",
-   "dateISO": "2026-12-27",
-   "time": "Multiple daily screenings (e.g. 1:00, 4:30, 8:00 PM)",
-   "venue": "Park Theatre, 698 Osborne St",
-   "url": "https://www.theparktheatre.ca/movie/dune-part-three-2/",
-   "blurb": "The Park Theatre is screening Dune: Part Three in true 70mm film, with several shows a day through New Year's Eve.",
-   "tags": [
-    "tix"
-   ],
-   "sellout": false,
-   "stream": "deep"
-  },
-  {
-   "title": "Sunday Afternoon Commander",
-   "date": "Dec 27",
-   "dateISO": "2026-12-27",
-   "time": "Afternoon",
-   "venue": "GameKnight Games and Cool Stuff, 519 Osborne St",
-   "url": "https://allevents.in/winnipeg/sunday-afternoon-commander/200030844603530",
-   "blurb": "Casual Magic: The Gathering Commander pods at GameKnight's weekly Sunday meetup. Bring a deck and drop in.",
-   "tags": [],
-   "sellout": false,
-   "stream": "confluence"
-  },
-  {
-   "title": "Marshland Wonderland",
-   "date": "Dec 26-27",
-   "dateISO": "2026-12-27",
-   "time": "10:00 am – 4:30 pm",
-   "venue": "Oak Hammock Marsh Wetland Discovery Centre, 1 Snow Goose Bay (near Stonewall)",
-   "url": "https://www.oakhammockmarsh.ca/events/marshland-wonderland/",
-   "blurb": "A holiday weekend at the marsh, last day today: guided snowshoe walks looking for winter birds and animal tracks, a talk on the hardy species that stay all winter, a kids' nature craft, and a trail scavenger hunt with prizes.",
-   "tags": [
-    "tix",
-    "fam"
-   ],
-   "sellout": false,
-   "stream": "sky"
-  },
   {
    "title": "D&D Winter Camp for Middle Schoolers",
    "date": "Dec 28-Jan 1",
@@ -427,6 +126,195 @@
    ],
    "sellout": false,
    "stream": "ripples"
+  },
+  {
+   "title": "Cindy & The City",
+   "date": "Dec 28-Jan 3",
+   "dateISO": "2026-12-28",
+   "time": "7:00 PM (3:00 PM Dec 31 & Jan 3)",
+   "venue": "West End Cultural Centre, 586 Ellice Ave",
+   "url": "https://wecc.ca/events/1-rbb5a-zj64b-hsjxs-j5cds-3g6jw-65m79-zrtgr-jkf7d-wzyae-bzzxw-ldzwz-7dgee-b74sy-6ktfc-czftk-b6s8b-8n8zb-wdwjw",
+   "blurb": "Sick and Twisted Theatre's 4th annual irreverent holiday panto, a relaxed-performance Cinderella riff running through Jan 3 (no show Jan 1). Tickets $10-$30 or pay-what-you-can; the Jan 2 show is ASL-interpreted, audio-described and livestreamed, and the Dec 29 and Jan 3 shows are mask-mandatory.",
+   "tags": [
+    "tix"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
+   "title": "Ningiukulu Teevee: Stories from the Arctic",
+   "date": "Through Jan 17",
+   "dateISO": "2026-12-28",
+   "time": "",
+   "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
+   "url": "https://www.wag.ca/exhibitions/ningiukulu-teevee/",
+   "blurb": "Last chance to see prints by Kinngait graphic artist Ning Teevee that draw on Inuit tales of Sedna, the traveller Kiviuq, animal fables and shamans. The show closes January 17, 2027.",
+   "tags": [
+    "tix"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
+   "title": "Ryan Smoluk: Maze City",
+   "date": "Through May 3",
+   "dateISO": "2026-12-28",
+   "time": "",
+   "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
+   "url": "https://www.wag.ca/exhibitions/ryan-smoluk-maze-city/",
+   "blurb": "Winnipeg artist Ryan Smoluk builds punk-infused, darkly funny worlds out of paint, found objects and discarded materials, taking aim at plastic pollution, consumerism and corporate greed. Runs to May 3, 2027.",
+   "tags": [
+    "tix"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
+   "title": "Maya de Forest: my brain like strips of confetti",
+   "date": "Through Jan 15",
+   "dateISO": "2026-12-28",
+   "time": "Mon-Fri 10 AM-5 PM",
+   "venue": "School of Art Gallery, University of Manitoba (Fort Garry campus)",
+   "url": "https://umanitoba.ca/art/school-of-art-gallery",
+   "blurb": "A solo exhibition by Maya de Forest in the School of Art Gallery's Main Gallery. Free, weekdays only, and it closes January 15, 2027. Check holiday hours before you go.",
+   "tags": [
+    "free"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
+   "title": "Nichol Marsch: Moonlight / klayr di leun",
+   "date": "Through Jan 29",
+   "dateISO": "2026-12-28",
+   "time": "",
+   "venue": "Gallery 1C03, Centennial Hall, University of Winnipeg, 515 Portage Ave",
+   "url": "https://www.uwinnipeg.ca/art-gallery/current-programming.html",
+   "blurb": "Nichol Marsch's exhibition at UWinnipeg's Gallery 1C03 (the second title is Michif for 'clair de lune'). Free, and it runs through January 29, 2027. The campus gallery may be closed over the holidays.",
+   "tags": [
+    "free"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
+   "title": "Zoo Lights",
+   "date": "Through Jan 3",
+   "dateISO": "2026-12-28",
+   "time": "5:00 PM – 10:00 PM (last entry 9 PM)",
+   "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+   "url": "https://www.assiniboinepark.ca/events/zoolights",
+   "blurb": "Holiday light trail at the zoo with carolers, Santa visits and hot chocolate by the fire, this year featuring Thomas Dambo's giant troll sculptures along the lit paths. Runs nightly through Jan 3; timed tickets ($18 + GST, ages 3+) must be bought online in advance.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "ripples"
+  },
+  {
+   "title": "TROLLS: Save the Humans",
+   "date": "Through Feb 13",
+   "dateISO": "2026-12-28",
+   "time": "Zoo hours (also at Zoo Lights by night)",
+   "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+   "url": "https://www.assiniboinepark.ca/events",
+   "blurb": "Danish artist Thomas Dambo's six huge troll sculptures, built from reclaimed materials, are hidden along the Zoo's outdoor trails. It makes a good winter walk with kids, and the exhibit runs until Feb 13, 2027 with Zoo admission.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "sky"
+  },
+  {
+   "title": "Munschbusters!",
+   "date": "Through Jan 3",
+   "dateISO": "2026-12-28",
+   "time": "Matinees and select evenings",
+   "venue": "Prairie Theatre Exchange, 3rd Floor Portage Place, 393 Portage Ave",
+   "url": "https://www.pte.mb.ca/munschbusters",
+   "blurb": "Debbie Patterson's high-energy holiday adaptation of Robert Munsch stories, including Alligator Baby, Mud Puddle and The Boy in the Drawer. The show runs about 50 minutes and suits ages 3+. Tickets are $15.50 for kids and $19 for adults, or $65 for a family 4-pack. Pyjama Party shows with cookies and milk run Jan 2 at 7pm and Jan 3 at 1pm, and an ASL-interpreted relaxed show plays Jan 2 at 3pm. The run ends Jan 3.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "ripples"
+  },
+  {
+   "title": "Winter Break in the Hangar",
+   "date": "Through Jan 3",
+   "dateISO": "2026-12-28",
+   "time": "10am-4pm",
+   "venue": "Royal Aviation Museum of Western Canada, 2088 Wellington Ave",
+   "url": "https://www.royalaviationmuseum.com/event/winter-break-in-the-hangar/",
+   "blurb": "A certified educator runs hands-on STEM programming on the hangar floor every day. These sessions are usually reserved for school groups. There's also an indoor playground and the historic aircraft collection, all included with admission. It runs daily through Jan 3.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "ripples"
+  },
+  {
+   "title": "Eaton's Fairytale Vignettes",
+   "date": "Through Jan 3",
+   "dateISO": "2026-12-28",
+   "time": "Winter holiday hours",
+   "venue": "Manitoba Children's Museum, 45 Forks Market Rd",
+   "url": "https://childrensmuseum.com/exhibit/eatons-fairytale-vignettes/",
+   "blurb": "The historic Eaton's Fairytale Vignettes, a Winnipeg holiday tradition, are on display at the museum for the season and included with admission. The last days are around Jan 3, during the museum's extended winter holiday hours.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "ripples"
+  },
+  {
+   "title": "Grandpa's Home Alone",
+   "date": "Through Jan 10",
+   "dateISO": "2026-12-28",
+   "time": "Thu-Sat 6:00 PM, Sun 5:00 PM",
+   "venue": "Destination Dinner Stage, Canad Inns Fort Garry, 1824 Pembina Hwy",
+   "url": "https://www.todocanada.ca/city/winnipeg/event/grandpas-home-alone/",
+   "blurb": "A holiday dinner-theatre comedy made and performed by local Winnipeg artists. The family leaves Grandpa behind for the holidays, and he takes on two clueless crooks with pranks and booby traps. Shows run Thursday to Sunday until Jan 10.",
+   "tags": [
+    "tix"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
+   "title": "Canad Inns Winter Wonderland",
+   "date": "Through Jan 2",
+   "dateISO": "2026-12-28",
+   "time": "6:00 PM – 10:00 PM nightly",
+   "venue": "Red River Exhibition Park (West Gate), 3977 Portage Ave",
+   "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
+   "blurb": "Western Canada's largest drive-through holiday light show: a 3.1 km route with over two million lights and 40+ new displays, plus pond skating and food stands. Last night is Sat, Jan 2; $30 per vehicle (1-7 people).",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "confluence"
+  },
+  {
+   "title": "Winter Hollow",
+   "date": "Through Jan 10",
+   "dateISO": "2026-12-28",
+   "time": "",
+   "venue": "The Leaf, Assiniboine Park, 145 The Leaf Way",
+   "url": "https://www.assiniboinepark.ca/leaf/visit-leaf/whats-on-at-the-leaf",
+   "blurb": "The Leaf's seasonal display turns the indoor gardens into a whimsical woodland gathering place full of festive touches, a warm escape from the cold. On until Jan 10; included with Leaf admission.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "confluence"
   },
   {
    "title": "Dino Archie",
@@ -630,6 +518,20 @@
    "stream": "ripples"
   },
   {
+   "title": "You Can See Everything",
+   "date": "Dec 29-Jan 3",
+   "dateISO": "2026-12-29",
+   "time": "7 PM (3:30 PM matinees Jan 2-3)",
+   "venue": "Dave Barber Cinematheque, 100 Arthur St",
+   "url": "https://davebarbercinematheque.com/films/you-can-see-everything/",
+   "blurb": "Lance Oppenheim and Nathan Fielder's 2026 documentary: as Elizabeth Holmes is about to go to prison, she lets a wary film crew follow her, and the portrait turns into a three-year descent. Screens Dec 29, Dec 30, Jan 2 and Jan 3.",
+   "tags": [
+    "tix"
+   ],
+   "sellout": false,
+   "stream": "deep"
+  },
+  {
    "title": "Family Engineering Fun",
    "date": "Dec 30",
    "dateISO": "2026-12-30",
@@ -751,6 +653,18 @@
    "tags": [],
    "sellout": false,
    "stream": "rapids"
+  },
+  {
+   "title": "Revved Up Open Mic",
+   "date": "Dec 30",
+   "dateISO": "2026-12-30",
+   "time": "8:00 PM",
+   "venue": "Torque Brewing, 830 King Edward St",
+   "url": "https://opencomedy.com/ca/gigs/winnipeg/torque-brewery",
+   "blurb": "Weekly Wednesday stand-up open mic at Torque Brewing, with 10 spots for comics and a pint-in-hand crowd. It runs every Wednesday into January (Jan 6, 13, 20, 27).",
+   "tags": [],
+   "sellout": false,
+   "stream": "deep"
   },
   {
    "title": "A New Year Extravaganza",
@@ -3831,6 +3745,21 @@
    "stream": "horizon"
   },
   {
+   "title": "Punjabi Story Time",
+   "date": "Jan 16",
+   "dateISO": "2027-01-16",
+   "time": "2:00 PM",
+   "venue": "Henderson Library, Akman Children's Room",
+   "url": "https://wpl.libcal.com/event/4102186",
+   "blurb": "A 30-minute session of stories, songs and rhymes in Punjabi and English for young children and their families.",
+   "tags": [
+    "free",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "horizon"
+  },
+  {
    "title": "Andrew Littleford Trio: The Flugelhorn Project",
    "date": "Jan 17",
    "dateISO": "2027-01-17",
@@ -5809,6 +5738,21 @@
    "stream": "horizon"
   },
   {
+   "title": "Kids in Kilts Robbie Burns Dinner",
+   "date": "Jan 30",
+   "dateISO": "2027-01-30",
+   "time": "Doors 5:00 PM, dinner 6:00 PM",
+   "venue": "St. Mary's Road United Church, 613 St. Mary's Rd",
+   "url": "https://www.eventbrite.ca/e/kids-in-kilts-parent-committee-robbie-burns-dinner-tickets-2004795499306",
+   "blurb": "The 9th annual Burns Night from the Kids in Kilts School of Highland Dance: a traditional Scottish supper (vegetarian option too), Celtic entertainment and highland dancing. Kids' tickets available, plus wine and Scotch flight presales.",
+   "tags": [
+    "tix",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "horizon"
+  },
+  {
    "title": "Aaron Shorr",
    "date": "Jan 31",
    "dateISO": "2027-01-31",
@@ -6399,6 +6343,21 @@
    "stream": "horizon"
   },
   {
+   "title": "Morden's Multicultural Winterfest",
+   "date": "Feb 6",
+   "dateISO": "2027-02-06",
+   "time": "12-5pm",
+   "venue": "Pavilions across Morden, MB (incl. Lake Minnewasta, 30 Colert Rd; Access Event Centre, 111-D Gilmour St)",
+   "url": "https://morden.ca/events/mordens-multicultural-winterfest",
+   "blurb": "Free one-day culture crawl about 90 minutes south of Winnipeg: five indoor pavilions with food and performances from around the world, plus an outdoor Canadian pavilion with ice sculptures and winter activities at Lake Minnewasta. Collect passport stamps to win prizes.",
+   "tags": [
+    "free",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "horizon"
+  },
+  {
    "title": "A Change Is Gonna Come",
    "date": "Feb 7",
    "dateISO": "2027-02-07",
@@ -6422,6 +6381,20 @@
    "blurb": "Christian pop singer-songwriter Joel Vaughn brings his tour to Winnipeg, with Jake Fretz also on the bill.",
    "tags": [
     "tix"
+   ],
+   "sellout": false,
+   "stream": "horizon"
+  },
+  {
+   "title": "Métis Beadwork – Wrap Around Beading",
+   "date": "Feb 8",
+   "dateISO": "2027-02-08",
+   "time": "5:00 PM – 7:45 PM",
+   "venue": "Bibliothèque de Saint-Boniface, Salle Marie Lynne Bernard",
+   "url": "https://wpl.libcal.com/event/4099776",
+   "blurb": "Learn the Red River Métis wrapped-cord technique from Paris Gauthier and make a beaded keychain. All supplies are provided, and the session is bilingual French/English for adults of any skill level.",
+   "tags": [
+    "free"
    ],
    "sellout": false,
    "stream": "horizon"
@@ -10734,6 +10707,21 @@
    "venue": "Multiple locations",
    "url": "https://wpgforfree.ca/event/free-comic-book-day-in-winnipeg/",
    "blurb": "Free Comic Book Day at participating Winnipeg shops.",
+   "tags": [
+    "free",
+    "fam"
+   ],
+   "sellout": false,
+   "stream": "horizon"
+  },
+  {
+   "title": "Narcisse Snake Dens",
+   "date": "May 1-14",
+   "dateISO": "2027-05-01",
+   "time": "",
+   "venue": "Narcisse Snake Dens, Highway 17, Narcisse, MB",
+   "url": "https://wpgforfree.ca/event/narcisse-snake-dens/",
+   "blurb": "Each spring tens of thousands of red-sided garter snakes come out of their limestone dens for mating season, the largest such gathering in the world. It's a free day trip about 90 minutes north of Winnipeg.",
    "tags": [
     "free",
     "fam"
