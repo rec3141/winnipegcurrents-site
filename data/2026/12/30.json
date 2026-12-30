@@ -181,6 +181,92 @@
       "stream": "rapids"
     },
     {
+      "title": "Munschbusters",
+      "date": "Through Jan 3",
+      "dateISO": "2026-12-30",
+      "time": "",
+      "venue": "Prairie Theatre Exchange, 393 Portage Ave",
+      "url": "https://www.pte.mb.ca/2026-2027",
+      "blurb": "PTE's family holiday show, adapted by Debbie Patterson from Robert Munsch's stories, plays its final performances through January 3 (no shows Dec 31 or Jan 1). Tickets are $15.50 for ages 2–13, and a family 4-pack is $65.",
+      "tags": [
+        "fam",
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Winter Break in the Hangar",
+      "date": "Through Jan 3",
+      "dateISO": "2026-12-30",
+      "time": "10:00 AM – 4:00 PM daily",
+      "venue": "Royal Aviation Museum of Western Canada, 2088 Wellington Ave",
+      "url": "https://royalaviationmuseum.com/events/",
+      "blurb": "Winter break programs at the aviation museum run through January 3. A certified educator leads hands-on STEM activities on the hangar floor, and there's indoor playground time too, all included with admission.",
+      "tags": [
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Eaton's Fairytale Vignettes",
+      "date": "Through Jan 3",
+      "dateISO": "2026-12-30",
+      "time": "9:30 AM – 4:30 PM",
+      "venue": "Manitoba Children's Museum, 45 Forks Market Rd",
+      "url": "https://childrensmuseum.com/whats-on/",
+      "blurb": "Last days to see the restored Eaton's holiday window displays, a Winnipeg tradition with 15 animated storybook scenes such as Cinderella and Humpty Dumpty. They're on until January 3 and included with museum admission.",
+      "tags": [
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Canad Inns Winter Wonderland",
+      "date": "Through Jan 2",
+      "dateISO": "2026-12-30",
+      "time": "6:00 PM – 10:00 PM",
+      "venue": "Red River Exhibition Park, 3977 Portage Ave",
+      "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
+      "blurb": "Winnipeg's drive-thru holiday light display wraps its 2026–27 season on Saturday, Jan 2. Admission is per vehicle, from $30 for a carload of up to 7.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "confluence"
+    },
+    {
+      "title": "Grandpa's Home Alone",
+      "date": "Through Jan 10",
+      "dateISO": "2026-12-30",
+      "time": "Thu–Sat doors 6pm, Sun doors 5pm",
+      "venue": "Destination Dinner Stage, Canad Inns Fort Garry, 1824 Pembina Hwy",
+      "url": "https://www.canadinns.com/destination-dinner-stage/",
+      "blurb": "Holiday comedy spoof served with a three-course plated dinner and dessert at intermission. The run ends January 10, Thursday to Sunday only.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "Winnipeg Wesmen vs. Manitoba Bisons Men's Basketball",
+      "date": "Dec 30",
+      "dateISO": "2026-12-30",
+      "time": "7:00 PM",
+      "venue": "Duckworth Centre, University of Winnipeg",
+      "url": "https://gobisons.ca/calendar.aspx?game_id=9536&sport_id=5",
+      "blurb": "A holiday-break crosstown men's basketball game, the Bisons visiting the Wesmen at the Duckworth Centre. It's an early look at the rivalry before the Duckworth Challenge in late January.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "roar"
+    },
+    {
       "title": "A New Year Extravaganza",
       "date": "Dec 31",
       "dateISO": "2026-12-31",
@@ -403,21 +489,6 @@
       "stream": "rapids"
     },
     {
-      "title": "Manitoba Moose vs. Abbotsford Canucks",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "4:00 PM",
-      "venue": "Canada Life Centre (300 Portage Ave)",
-      "url": "https://www.canadalifecentre.ca/events/moose-events/",
-      "blurb": "AHL home game as the Manitoba Moose close out the year against Abbotsford.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "roar"
-    },
-    {
       "title": "Moose vs. Canucks (New Year's Eve)",
       "date": "Dec 31",
       "dateISO": "2026-12-31",
@@ -445,35 +516,6 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "New Year's Eve at The Forks",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "See listings",
-      "venue": "The Forks",
-      "url": "https://www.theforks.com/events/signature-events-attractions-tours/signature-events/new-years-at-the-forks",
-      "blurb": "Winnipeg's traditional outdoor New Year's Eve celebration at The Forks with skating, fireworks, and family activities.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "New Year's Eve at the Leaf",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Evening",
-      "venue": "The Leaf, Assiniboine Park (145 Leaf Way)",
-      "url": "https://www.assiniboinepark.ca/",
-      "blurb": "A tropical-biome New Year's Eve celebration with live entertainment and food stations under glass at The Leaf.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
       "stream": "confluence"
     },
     {
@@ -812,20 +854,6 @@
       ],
       "sellout": false,
       "stream": "sky"
-    },
-    {
-      "title": "Streetheart New Year's Eve",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:00 PM",
-      "venue": "Club Regent Event Centre (1425 Regent Ave W)",
-      "url": "https://concerts50.com/venues/canada/winnipeg-mb/club-regent-event-centre",
-      "blurb": "Winnipeg classic rockers Streetheart ring in the New Year with a live show.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
     },
     {
       "title": "Tabula Rasa NYE Prix Fixe",
@@ -1735,16 +1763,16 @@
       "title": "Harlem Globetrotters: Rivalry Tour",
       "date": "Jan 5",
       "dateISO": "2027-01-05",
-      "time": "7 PM",
-      "venue": "Canada Life Centre",
-      "url": "https://www.canadalifecentre.ca/calendar-events/harlem-globetrotters-rivalry-tour/",
-      "blurb": "Trick shots, slam dunks and court-side comedy as the Globetrotters bring their all-new 2027 world tour downtown.",
+      "time": "7:00 PM",
+      "venue": "Canada Life Centre, 300 Portage Ave",
+      "url": "https://www.todocanada.ca/city/winnipeg/event/harlem-globetrotters-rivalry-tour/",
+      "blurb": "The Globetrotters bring their 2027 world tour to downtown Winnipeg for trick shots, crowd contests and a game against the Washington Generals. Tickets from about $31.75; a pre-show Ultimate Fan Pass starts at 5:30 PM.",
       "tags": [
-        "fam",
-        "tix"
+        "tix",
+        "fam"
       ],
       "sellout": true,
-      "stream": "horizon"
+      "stream": "roar"
     },
     {
       "title": "Jordan Welwood",
@@ -1978,7 +2006,7 @@
       "stream": "horizon"
     },
     {
-      "title": "Preacher Lawson at Rumor's",
+      "title": "Preacher Lawson Live",
       "date": "Jan 7-9",
       "dateISO": "2027-01-07",
       "time": "",
@@ -1990,20 +2018,6 @@
       ],
       "sellout": true,
       "stream": "horizon"
-    },
-    {
-      "title": "Preacher Lawson Live",
-      "date": "Jan 7-9",
-      "dateISO": "2027-01-07",
-      "time": "7:45 PM / 9:45 PM shows",
-      "venue": "Rumor's Comedy Club",
-      "url": "https://www.bandsintown.com/c/winnipeg-mb/all-dates/genre/comedy",
-      "blurb": "Multi-night stand-up comedy run by comedian Preacher Lawson with early and late shows.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
     },
     {
       "title": "The Proper Pub Quiz",
@@ -2032,20 +2046,6 @@
       ],
       "sellout": false,
       "stream": "horizon"
-    },
-    {
-      "title": "Winnipeg Jets vs. Nashville Predators",
-      "date": "Jan 7",
-      "dateISO": "2027-01-07",
-      "time": "7:00 PM",
-      "venue": "Canada Life Centre (300 Portage Ave)",
-      "url": "https://www.canadalifecentre.ca/events/jets-events/",
-      "blurb": "NHL game with a mittens giveaway as the Jets host Nashville.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "roar"
     },
     {
       "title": "Adult Only Storytelling Open Mic",
@@ -2816,33 +2816,6 @@
       "stream": "horizon"
     },
     {
-      "title": "Manitoba Moose vs. Texas Stars",
-      "date": "Jan 10",
-      "dateISO": "2027-01-10",
-      "time": "2:00 PM",
-      "venue": "Canada Life Centre (300 Portage Ave)",
-      "url": "https://www.canadalifecentre.ca/events/moose-events/",
-      "blurb": "AHL home game on Minor Hockey Weekend as the Moose host Texas.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "roar"
-    },
-    {
-      "title": "Manitoba New Curlers One Day Funspiel",
-      "date": "Jan 10",
-      "dateISO": "2027-01-10",
-      "time": "",
-      "venue": "Granite Curling Club, 1 Granite Way",
-      "url": "https://curlmanitoba.org/event/manitoba-new-curlers-one-day-funspiel-2/",
-      "blurb": "A one-day fun bonspiel for newer curlers, held during Manitoba Open weekend at the historic Granite Curling Club.",
-      "tags": [],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
       "title": "Moose vs. Stars (MooseMania)",
       "date": "Jan 10",
       "dateISO": "2027-01-10",
@@ -2853,6 +2826,18 @@
       "tags": [
         "tix"
       ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "Manitoba New Curlers One Day Funspiel",
+      "date": "Jan 10",
+      "dateISO": "2027-01-10",
+      "time": "",
+      "venue": "Granite Curling Club, 1 Granite Way",
+      "url": "https://curlmanitoba.org/event/manitoba-new-curlers-one-day-funspiel-2/",
+      "blurb": "A one-day fun bonspiel for newer curlers, held during Manitoba Open weekend at the historic Granite Curling Club.",
+      "tags": [],
       "sellout": false,
       "stream": "horizon"
     },
@@ -2899,6 +2884,20 @@
       ],
       "sellout": true,
       "stream": "horizon"
+    },
+    {
+      "title": "Samosas and Chana Masala",
+      "date": "Jan 10",
+      "dateISO": "2027-01-10",
+      "time": "",
+      "venue": "St. John's Leisure Centre, 601 Aikins St",
+      "url": "https://www.active.com/winnipeg-mb/cooking/classes/samosas-and-chana-masala-2027",
+      "blurb": "Hands-on City of Winnipeg cooking class making crispy from-scratch samosas and a spiced chickpea chana masala. $40 plus a $25 cash lab fee, ages 14+. Bring a container for leftovers.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "confluence"
     },
     {
       "title": "ACOTAR 7 Midnight Release Party",
@@ -3588,15 +3587,13 @@
     },
     {
       "title": "Winnipeg Optimist Athletics Winter Open",
-      "date": "Jan 15-16",
+      "date": "Jan 15",
       "dateISO": "2027-01-15",
       "time": "",
       "venue": "James Daly Fieldhouse, University of Manitoba",
-      "url": "https://gobisons.ca/sports/track-and-field/schedule",
-      "blurb": "A two-day indoor track and field open for Manitoba's club, high school and university athletes, held at the U of M fieldhouse.",
-      "tags": [
-        "fam"
-      ],
+      "url": "https://gobisons.ca/calendar.aspx?game_id=9487&sport_id=13",
+      "blurb": "An indoor track and field meet hosted by Winnipeg Optimist Athletics, with Bisons athletes competing alongside club and open athletes.",
+      "tags": [],
       "sellout": false,
       "stream": "horizon"
     },
@@ -4274,7 +4271,7 @@
       "stream": "horizon"
     },
     {
-      "title": "Winterruption 2027",
+      "title": "Winterruption WPG",
       "date": "Jan 20-24",
       "dateISO": "2027-01-20",
       "time": "See listings",
@@ -4285,34 +4282,6 @@
         "tix"
       ],
       "sellout": true,
-      "stream": "horizon"
-    },
-    {
-      "title": "Winterruption Winnipeg",
-      "date": "Jan 20-24",
-      "dateISO": "2027-01-20",
-      "time": "See listings",
-      "venue": "Various venues, Winnipeg",
-      "url": "https://www.winterruptionwpg.ca/",
-      "blurb": "A multi-day winter arts and music festival that transforms venues and businesses across Winnipeg.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
-      "title": "Winterruption WPG",
-      "date": "Jan 20-24",
-      "dateISO": "2027-01-20",
-      "time": "See listing",
-      "venue": "Seven venues across Winnipeg",
-      "url": "https://staywinnipeg.ca/events.html",
-      "blurb": "Multi-venue winter arts and music festival held across seven Winnipeg venues.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
       "stream": "horizon"
     },
     {
@@ -4768,6 +4737,20 @@
       "stream": "horizon"
     },
     {
+      "title": "RISE!",
+      "date": "Jan 22",
+      "dateISO": "2027-01-22",
+      "time": "9:00 AM – 4:00 PM",
+      "venue": "Wyndham Garden Winnipeg Airport, 460 Madison St",
+      "url": "https://www.eventbrite.ca/e/rise-tickets-2006238472277",
+      "blurb": "A full-day empowerment conference for Indigenous women, hosted by Jessica Dumas and Jill Featherstone. It covers reclaiming personal power, purpose, voice and confidence through interactive workshops and networking. $159 includes lunch and a workbook.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
       "title": "Battle for the Skull of An'gr'ant",
       "date": "Jan 23",
       "dateISO": "2027-01-23",
@@ -4926,20 +4909,6 @@
     },
     {
       "title": "Kim Mitchell and Pumps",
-      "date": "Sat, Jan 23",
-      "dateISO": "2027-01-23",
-      "time": "",
-      "venue": "Club Regent Event Centre",
-      "url": "https://web-a.origin.livenation.com/venue/KovZpZAEee7A/club-regent-event-centre-events",
-      "blurb": "Canadian rock staple Kim Mitchell with special guests.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
-      "title": "Kim Mitchell with The Pumps & Orphan",
       "date": "Jan 23",
       "dateISO": "2027-01-23",
       "time": "7:00 PM",
@@ -5140,10 +5109,10 @@
       "title": "Solaire, Twin Mattress, 「Placeholder」",
       "date": "Jan 23",
       "dateISO": "2027-01-23",
-      "time": "Doors 6:00 PM",
-      "venue": "The Handsome Daughter (61 Sherbrook St)",
-      "url": "https://reallovewpg.com/shows/solaire27",
-      "blurb": "An early Winterruption festival show of local indie acts.",
+      "time": "9:30 PM (doors 9:00)",
+      "venue": "Handsome Daughter (61 Sherbrook St)",
+      "url": "https://www.winterruptionwpg.ca/schedule",
+      "blurb": "Michigan grindcore trio Cloud Rat headline the late Winterruption show with Manitoba mincecore veterans Archagathus and CO. (Jan 23, 2027 per the festival schedule.)",
       "tags": [
         "tix"
       ],
@@ -5214,20 +5183,6 @@
       "venue": "Alloway Hall, Manitoba Museum, 190 Rupert Ave",
       "url": "https://www.showpass.com/wintergalactic/",
       "blurb": "A Y2K-themed winter rave, and the first joint party from Winnipeg Rave Community and Haus of Panda. DJs include Haus of Panda, Rivex, ACX Money, Groove Belle, Kash, Soul Sistas and Go-San. Dress in blue, white, silver or chrome. 18+.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
-      "title": "Winterruption: Solaire with Twin Mattress",
-      "date": "Jan 23",
-      "dateISO": "2027-01-23",
-      "time": "9:30 PM (doors 9:00)",
-      "venue": "Handsome Daughter (61 Sherbrook St)",
-      "url": "https://www.winterruptionwpg.ca/schedule",
-      "blurb": "Michigan grindcore trio Cloud Rat headline the late Winterruption show with Manitoba mincecore veterans Archagathus and CO. (Jan 23, 2027 per the festival schedule.)",
       "tags": [
         "tix"
       ],
@@ -5385,6 +5340,21 @@
       "blurb": "Brooklyn garage-psych band Habibi close out Winterruption at Sidestage with Winnipeg's Holy Void and Luana Moth. All ages, doors at 7.",
       "tags": [
         "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "The NeverEnding Story",
+      "date": "Jan 24",
+      "dateISO": "2027-01-24",
+      "time": "1:00 PM",
+      "venue": "Dave Barber Cinematheque, 100 Arthur St",
+      "url": "https://allevents.in/winnipeg/cabin-fever-the-neverending-story/200031303041313",
+      "blurb": "Free Cabin Fever family screening of the 1984 fantasy classic: Atreyu, Falkor the luck dragon and a race to save Fantasia from The Nothing. Space is limited, so reserve ahead. Unclaimed seats are released 15 minutes after showtime.",
+      "tags": [
+        "free",
+        "fam"
       ],
       "sellout": false,
       "stream": "horizon"
@@ -5555,6 +5525,20 @@
       "stream": "horizon"
     },
     {
+      "title": "Warhammer Underworlds",
+      "date": "Jan 27",
+      "dateISO": "2027-01-27",
+      "time": "5:30 PM",
+      "venue": "GameKnight Games and Cool Stuff, 519 Osborne St",
+      "url": "https://allevents.in/winnipeg/warhammer-underworlds/200031334244814",
+      "blurb": "A beginner-friendly Warhammer Underworlds night where no experience is needed, $5 per player. It runs every other Wednesday.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
       "title": "Ash Grunwald",
       "date": "Jan 28",
       "dateISO": "2027-01-28",
@@ -5642,20 +5626,6 @@
     },
     {
       "title": "Real Love Thursday w/ Also-Ran, Marmur, 4EVERMORE",
-      "date": "Jan 28",
-      "dateISO": "2027-01-28",
-      "time": "7:00 PM",
-      "venue": "The Handsome Daughter (61 Sherbrook St)",
-      "url": "https://reallovewpg.com/",
-      "blurb": "A regular local-bill indie show at the Handsome Daughter.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
-      "title": "Real Love Thursday with Also-Ran, Marmur and 4EVERMORE",
       "date": "Jan 28",
       "dateISO": "2027-01-28",
       "time": "7:30 PM (doors 7)",
@@ -6243,20 +6213,6 @@
     },
     {
       "title": "Men Without Hats and Spoons",
-      "date": "Sat, Jan 30",
-      "dateISO": "2027-01-30",
-      "time": "",
-      "venue": "Club Regent Event Centre",
-      "url": "https://www.ticketmaster.ca/club-regent-event-centre-tickets-winnipeg/venue/139542",
-      "blurb": "80s new wave hitmakers with Spoons.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
-      "title": "Men Without Hats with Spoons",
       "date": "Jan 30",
       "dateISO": "2027-01-30",
       "time": "7:00 PM",
@@ -7502,13 +7458,13 @@
       "title": "Festival du Voyageur",
       "date": "Feb 12-21",
       "dateISO": "2027-02-12",
-      "time": "See listings",
+      "time": "",
       "venue": "Parc du Voyageur (Whittier Park), St. Boniface",
       "url": "https://heho.ca/en/",
-      "blurb": "Western Canada's biggest winter festival returns for its 58th edition, Feb 12–21, with snow sculptures, fiddling, tire d'érable and packed music tents. Coeur de Pirate, Étienne Fletcher, Jérémie & the Delicious Hounds and Flora Luna are the first acts announced, with the full lineup due Jan 12; tickets are on sale now.",
+      "blurb": "The 58th Festival du Voyageur runs ten days in Whittier Park, with snow sculptures, fiddling and jigging contests, and voyageur food and music. Coeur de Pirate, Étienne Fletcher, Jérémie & the Delicious Hounds and Flora Luna are already announced, and the full lineup comes out Jan 12. Admission is now electronic, and some days may sell out, so buy ahead.",
       "tags": [
-        "fam",
-        "tix"
+        "tix",
+        "fam"
       ],
       "sellout": true,
       "stream": "horizon"
@@ -8606,20 +8562,6 @@
       "date": "Feb 21",
       "dateISO": "2027-02-21",
       "time": "7:00 PM",
-      "venue": "Park Theatre (698 Osborne St)",
-      "url": "https://allevents.in/winnipeg/the%20park%20theatre",
-      "blurb": "Folk metal touring bill headlined by Eluveitie.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "horizon"
-    },
-    {
-      "title": "Eluveitie, NiNi, Illumishade",
-      "date": "Feb 21",
-      "dateISO": "2027-02-21",
-      "time": "7:00 PM",
       "venue": "The Park Theatre (698 Osborne St)",
       "url": "https://allevents.in/winnipeg/the%20park%20theatre",
       "blurb": "Touring folk-metal band Eluveitie headlines with support from NiNi and Illumishade.",
@@ -8729,6 +8671,20 @@
       "venue": "Burton Cummings Theatre",
       "url": "https://www.burtoncummingstheatre.ca/event/war-on-the-catwalk-2/",
       "blurb": "Drag Race favourites strut into the Burt for the touring WAR on the Catwalk revue.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "Petunia & the Vipers with Gabriela Ocejo",
+      "date": "Feb 22",
+      "dateISO": "2027-02-22",
+      "time": "",
+      "venue": "Public Domain, 633 Portage Ave",
+      "url": "https://www.songkick.com/concerts/43595364-petunia-and-the-vipers-at-public-domain",
+      "blurb": "Vancouver's genre-bending roots-and-rockabilly troubadour Petunia brings the solo SOLO X-Canada Winter Tour to Public Domain, with Gabriela Ocejo opening.",
       "tags": [
         "tix"
       ],
@@ -9321,7 +9277,7 @@
       "stream": "horizon"
     },
     {
-      "title": "U SPORTS Track and Field Championships",
+      "title": "U SPORTS Track & Field Championships",
       "date": "Mar 4-6",
       "dateISO": "2027-03-04",
       "time": "",
