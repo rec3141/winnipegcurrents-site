@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "window": {
-    "start": "2026-12-31",
-    "end": "2027-01-14",
-    "label": "December 31, 2026 – January 14, 2027"
+    "start": "2027-01-01",
+    "end": "2027-01-15",
+    "label": "January 1 – January 15, 2027"
   },
   "headwaters": [
     {
@@ -26,865 +26,6 @@
     }
   ],
   "events": [
-    {
-      "title": "A New Year Extravaganza",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "4:00 PM – 3:00 AM (doors 12 PM)",
-      "venue": "Club 200, 190 Garry St",
-      "url": "https://allevents.in/winnipeg/a-new-year-extravaganza/100002006625249137",
-      "blurb": "Club 200's biggest party of the year: a New Year's Eve show hosted by Miss Club 200 Traycee and The Queen Adrian, with special guest Anita Stallion and DJ Danno. 18+. General admission is about $23, and a dinner-and-show ticket is about $55.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "All Night Fiesta",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM (doors 8:00 PM)",
-      "venue": "West End Cultural Centre, 586 Ellice Ave",
-      "url": "https://westendculturalcentre.thundertix.com/events/274691",
-      "blurb": "A Latin rock New Year's Eve party at the WECC with El Boludo del Rock, El Léon and the Strangers, and La Quermés Eterna, playing until the countdown and after.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Amarula with Ethan J. Wiebe and Blood Vivienne",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:00 PM",
-      "venue": "The Handsome Daughter, 61 Sherbrook St",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/new-years-eve-2027-at-handsome-daughter/",
-      "blurb": "Real Love Winnipeg's New Year's Eve party at the Handsome Daughter, with local sets from Amarula, Ethan J. Wiebe and Blood Vivienne. Tickets are about $22.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Black Tie Masquerade",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7 PM – 2 AM",
-      "venue": "GRETA Bar, 115 Garry St",
-      "url": "https://www.showpass.com/greta-bar-ywg-masquerade-nye-party/",
-      "blurb": "Masks and formalwear New Year's Eve party at GRETA Bar downtown with a DJ until 2 AM. GA from $30 before 8 PM.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Bollywood NYE Party",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM – 2:00 AM",
-      "venue": "River City Sports Bar & Events Centre, 300-1395 Ellice Ave",
-      "url": "https://allevents.in/winnipeg/bollywood-nye-party-500-people-biggest-venue-of-winnipeg/200031396380917",
-      "blurb": "Bollywood Takeover's New Year's Eve party for 500+ people, with DJ Nish and DJ Maneiac playing mostly Bollywood music and a confetti shower at midnight. Smart club wear. The listing gives two different times (9–2 and 10–3), so check before you go.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Bollywood NYE with JANNAT",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM – 2:00 AM",
-      "venue": "Pyramid Cabaret, 176 Fort St",
-      "url": "https://allevents.in/winnipeg/new-years-eve-celebrations-winnipeg-2027/100002005831460895",
-      "blurb": "JANNAT's fourth New Year's Eve in a row, a Bollywood dance party that rings in 2027 on Fort Street. It's 18+, and tickets run about $23–28.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Celebrate Life 2027",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM",
-      "venue": "CPR – Caribbean Party Restaurant, 928 Sherbrook St",
-      "url": "https://allevents.in/winnipeg/celebrate-life-2027/200031334793331",
-      "blurb": "A Caribbean New Year's Eve party with DJ Nappy Skull and DJ General B. Entry is free until midnight, with $5 shots and $30 beer buckets.",
-      "tags": [
-        "free"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Champagne Supernova",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM",
-      "venue": "Alloway Hall, Manitoba Museum, 190 Rupert Ave",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/champagne-supernova/",
-      "blurb": "A dress-to-impress New Year's Eve party inside the Manitoba Museum, billed as Winnipeg's biggest visual countdown to 2027. Tickets are about $29-$107; photo ID is required and there is a coat check.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "Charleswood Legion NYE Dinner & Dance",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "6:00pm",
-      "venue": "Royal Canadian Legion Branch 100 (Charleswood), 6003 Roblin Blvd",
-      "url": "https://allevents.in/winnipeg/new-years-dinner-and-dance/200031240076635",
-      "blurb": "The Charleswood Legion's old-school New Year's Eve: dinner, then dancing into 2027. Tickets are sold at the Legion bar.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "Dr. Rocktopus",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "Toad in the Hole Pub (112 Osborne St)",
-      "url": "https://www.songkick.com/concerts/43152907-dr-rocktopus-at-toad-in-the-hole-pub",
-      "blurb": "Winnipeg party-rock cover band Dr. Rocktopus plays New Year's Eve at the Toad in Osborne Village. Ticket details not yet posted.",
-      "tags": [],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Funky Miracles NYE",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Doors 9:00 PM, music 10:00 PM-3:00 AM",
-      "venue": "Park Theatre (698 Osborne St)",
-      "url": "https://www.showpass.com/nye26/",
-      "blurb": "Real Love Winnipeg's 11th annual New Year's Eve: the Funky Miracles play two long sets, with Boy Golden, Fontine, Diaphanie, Amos the Kid, Sam Singer and Dominique Adams as guests and an opening set from Crabskull and E.GG. 18+, about $37.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
-    },
-    {
-      "title": "Golden Countdown",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Evening",
-      "venue": "Boom Boom Room, 1855 Pembina Hwy",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/new-years-eve-2027-winnipeg-countdown/",
-      "blurb": "Endless Heat's New Year's Eve 2027 nightlife party with a midnight countdown, aimed at students and young professionals. Tickets are about $28-$49.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Harlequin",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "6pm",
-      "venue": "Pony Corral Restaurant & Bar (Pier 7), Winnipeg",
-      "url": "https://harlequintheband.com/tour-dates/",
-      "blurb": "Winnipeg rock veterans Harlequin ('Innocence', 'Superstitious Feeling') play a New Year's Eve dinner-and-show night at the Pony Corral. Confirm tickets with the venue.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
-    },
-    {
-      "title": "Interlake Brewing NYE Dinner & Party",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "5 PM – 2 AM",
-      "venue": "Interlake Brewing Co., 72 1st Ave, Gimli",
-      "url": "https://www.interlakebrewing.com/events/nye-dinner-party",
-      "blurb": "Four-course New Year's Eve dinner with cask and drink specials, DJ Princess Die and rooftop sparklers at midnight, at Gimli's lakeside brewery. $80 per person. It usually sells out, so book early at 204-642-8313.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "Irie and Ice",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:30 PM – 1:00 AM",
-      "venue": "Di Caribbean Grill Restaurant, 3025 Pembina Hwy",
-      "url": "https://allevents.in/winnipeg/nye-2026-irie-and-ice/100002004907934603",
-      "blurb": "A Jamaican-flavoured New Year's Eve party at a Pembina Highway Caribbean grill, with music and community to ring in 2027. General admission is about $76.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "Irvin Miller Band",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:30 PM – 1 AM",
-      "venue": "Times Change(d) High & Lonesome Club, 234 Main St",
-      "url": "https://www.eventbrite.ca/e/new-years-eve-irvin-miller-band-tickets-2003266504040",
-      "blurb": "Ring in 2027 at the High & Lonesome Club with the Irvin Miller Band's roots, blues and rock. SOLD OUT — tickets via resale/waitlist only.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
-    },
-    {
-      "title": "Moose vs. Canucks (New Year's Eve)",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "4:00 PM",
-      "venue": "Canada Life Centre, 300 Portage Ave",
-      "url": "https://moosehockey.com/schedule/",
-      "blurb": "An early New Year's Eve puck drop as the Moose close out 2026 against the Vancouver Canucks' AHL affiliate. It finishes in time for evening plans. This is the second of back-to-back home games against Abbotsford during the Moose's 10-game holiday home stand.",
-      "tags": [
-        "fam",
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "roar"
-    },
-    {
-      "title": "New Year's Eve 2027",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Dinner 6–9 PM, dancing until 1 AM",
-      "venue": "Assiniboia Downs, 3975 Portage Ave",
-      "url": "https://asdowns.com/dining/new-years-eve-dinner-dance/",
-      "blurb": "Prime rib and seafood buffet, then DJ dancing until 1 AM hosted by CJOB's Kathy Kennedy, with a late lunch at 11 PM, party favours and a chance to win a share of $2,027. Adults $87.95, kids 12 and under $49.95, dance only $29.95 (plus taxes and gratuities). Usually sells out; book at 204-885-3330.",
-      "tags": [
-        "fam",
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "Night Magic: Studio 54 NYE",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM – 2:00 AM",
-      "venue": "The Met, 281 Donald St",
-      "url": "https://www.showpass.com/night-magic-2027/",
-      "blurb": "Three stages of disco, house and EDM fill the Met, with drag performances, stilt walkers, flow artists, a glitter booth and a midnight countdown. Dress retro-fabulous. 18+.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE 2027 with Anmol and RayBoomin",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9 PM – 2 AM",
-      "venue": "Commonwealth, 456 Main St",
-      "url": "https://www.showpass.com/commonwealthnye2027/",
-      "blurb": "Exchange District New Year's Eve party at Commonwealth with DJs Anmol and RayBoomin spinning hip-hop, R&B and throwbacks. Tickets from about $16.50.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE at Asessippi",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Tubing until 8:30 PM; fireworks 9:15 PM and midnight",
-      "venue": "Asessippi Ski Area & Resort, near Inglis",
-      "url": "https://asessippi.com/event/nye-at-asessippi/",
-      "blurb": "Ring in 2027 on the slopes with skiing, tubing, two fireworks shows, a New Year's Eve dinner special and the annual Midnight Run down Easy Street.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "sky"
-    },
-    {
-      "title": "NYE at Sidestage w/ Vapour Trails",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9 PM",
-      "venue": "Sidestage (700 Osborne St)",
-      "url": "https://www.sidestagewpg.com/tm-event/nye-at-sidestage-w-vapour-trails/",
-      "blurb": "Ring in 2027 in the Park Theatre's side room with Vapour Trails. One of the cheaper NYE tickets in town at about $14; doors at 8.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE at the Leaf",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:00 PM – 1:00 AM",
-      "venue": "The Leaf, 145 The Leaf Way, Assiniboine Park",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/new-years-eve-at-the-leaf/",
-      "blurb": "Ring in 2027 among the biomes at The Leaf, with food stations, passed canapés, live entertainment and a complimentary midnight toast. General admission and VIP tickets run $85–$145 plus GST.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "NYE Chez Nonsuch",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "Nonsuch Brewing Co., 125 Pacific Ave",
-      "url": "https://www.opentable.ca/r/nonsuch-brewing-co-winnipeg",
-      "blurb": "Nonsuch's New Year's Eve dinner in the Exchange: a five-course prix fixe, plus a pared-down regular menu (the burger is on it). Reserve through OpenTable or email events@nonsuch.beer.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "NYE Countdown Party",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Evening",
-      "venue": "Grand Royal Legacy Hotel, 44 McPhillips St",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/new-year-eve-party-2027/",
-      "blurb": "A New Year's Eve countdown party at the Grand Royal Legacy Hotel, with tickets from about $17 to $55.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE Gala at Rumor's",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "10:15 PM",
-      "venue": "Rumor's Restaurant and Comedy Club (2025 Corydon Ave)",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/nye-gala-at-rumours/",
-      "blurb": "A late-night New Year's Eve comedy gala show at Rumor's Comedy Club.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
-    },
-    {
-      "title": "NYE Games & Glam",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Evening into 2 AM",
-      "venue": "The Rec Room, Seasons of Tuxedo",
-      "url": "https://www.therecroom.com/winnipeg-tuxedo/entertainment/nye-games-glam/2652",
-      "blurb": "The Rec Room's New Year's Eve party for ages 19+, with arcade games and entertainment. General admission ($26.50) includes an 80-credit game card, 10 bonus games and a countdown toast. Premium ($61.50) adds a 9-10 PM dessert party.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "NYE Rave Crawl",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:00 PM - 6:00 AM",
-      "venue": "Millennium Centre, 389 Main St",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/nye-rave-crawl/",
-      "blurb": "An all-night New Year's Eve rave at the historic Millennium Centre that runs from 8 PM until 6 AM on New Year's Day. Tickets are about $26-$57.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE Retro Singles Party",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:00pm–1:00am",
-      "venue": "Torque Brewing, 830 King Edward St",
-      "url": "https://allevents.in/winnipeg/winnipeg-new-years-eve-retro-singles-party-ages-35/100002005981911898",
-      "blurb": "A 35+ singles mixer in the Torque taproom at 8pm, then an '80s and '90s retro dance party from 10pm through the countdown. About $18.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE Seafood Boil",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7:00 PM seating",
-      "venue": "Barn Hammer Brewing Co., 595 Wall St",
-      "url": "https://www.eventbrite.ca/e/nye-seafood-boil-barn-hammer-brewing-co-tickets-2006682427158",
-      "blurb": "Barn Hammer and Raw Bar Oyster Co. host the brewery's last seafood boil of 2026, with one 7 PM seating. Tickets from $90.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "NYE Shutdown",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 pm – 3:00 am",
-      "venue": "Diablo Nightclub, 441 Main St",
-      "url": "https://allevents.in/winnipeg/new-year-eve-shutdown/100002005606422800",
-      "blurb": "A New Year's Eve party playing Bollywood, Punjabi, Afro and EDM, with a midnight countdown that includes pyro, CO₂ blasts and confetti. Tickets are about $32–$49 and booths are available. You need physical photo ID to get in.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "NYE Wine Tasting + Karaoke",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7 PM – 1 AM",
-      "venue": "Shrugging Doctor Beverage Company, 483 Berry St",
-      "url": "https://allevents.in/winnipeg/new-years-eve-wine-tasting-karaoke/100002005997413263",
-      "blurb": "The urban winery rings in 2027 with flights of its own wines, a small-batch sparkling wine made from Southern Manitoba grapes, one-night-only charcuterie boards of New Year's foods from around the world, and open karaoke. Free entry, or ticketed flight and date-night packages. 18+.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "NYE with CRUSH",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7:00 PM – 1:00 AM",
-      "venue": "River City Sports Bar & Events Centre, 300-1395 Ellice Ave",
-      "url": "https://river-city-sports-bar-events-centre.bloomtickets.ca/event/4455",
-      "blurb": "A New Year's Eve party with the live band CRUSH plus the house DJ, food and dessert, party favours and a midnight champagne toast. General tickets start at $30; VIP tables for 4–6 come with platters and champagne.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Promenade Brasserie NYE Prix Fixe",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "3:00 PM – 10:30 PM",
-      "venue": "Promenade Brasserie, 130 Provencher Blvd",
-      "url": "https://tableagent.com/winnipeg/promenade-brasserie/event/288009/new-years-eve-dinner/",
-      "blurb": "A ticketed New Year's Eve prix fixe dinner ($125 per guest) at the St. Boniface French brasserie, with the ticket price taken off the bill. A separate New Year's Eve brunch runs 9 AM–3 PM the same day.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "confluence"
-    },
-    {
-      "title": "Pure Elegance: The NYE Affair",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "10:00 PM",
-      "venue": "Savana, 625 Portage Ave",
-      "url": "https://allevents.in/winnipeg/pure-elegance-the-nye-affair/100002005975808643",
-      "blurb": "A formal-wear NYE party with dancehall, Afrobeats, amapiano, hip-hop, R&B and soca until 2 AM, presented by Aces Entertainment. About $23.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Resolution NYE",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Evening (see ticket)",
-      "venue": "314 Donald St (next to the Alt Hotel)",
-      "url": "https://3common.com/nye",
-      "blurb": "R&B and hip-hop New Year's Eve party downtown with DLO and D$J. Tickets around $35.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Rockbuster",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM",
-      "venue": "King's Head Pub, 120 King St",
-      "url": "https://www.manitobamusic.com/livemusic/display,event/113695/new-year-s-even",
-      "blurb": "Rockbuster plays New Year's Eve at the Exchange District pub.",
-      "tags": [],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Saint Whiskey with Simon and The Sunburns and Mitchell Makoons",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "8:00 PM - 2:00 AM",
-      "venue": "The Osborne Taphouse, 112 Osborne St",
-      "url": "https://allevents.in/winnipeg/new-years-eve-at-osborne-taphouse/100002003898943684",
-      "blurb": "A three-band New Year's Eve in Osborne Village, with champagne and a snack at midnight (about $23).",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "Sierra NYE DJ Party",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00pm–2:00am",
-      "venue": "Sierra Cafe & Lounge, 160 Osborne St",
-      "url": "https://allevents.in/winnipeg/new-years-eve-at-sierra-cafe-and-lounge/100002006225487439",
-      "blurb": "A DJ, dancing and drinks at Sierra Cafe & Lounge in Osborne Village. General admission is about $24, and a dinner reservation includes a free party ticket.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
-    {
-      "title": "SMITH NYE Dinner",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "4:00pm–10:30pm (2-hour seatings)",
-      "venue": "SMITH Restaurant, Inn at The Forks, 75 Forks Market Rd",
-      "url": "https://smithrestaurant.ca/new-years-eve/",
-      "blurb": "A chef-curated three-course NYE dinner for $80 (butter-poached lobster tail with ricotta gnudi, or red wine–braised beef), with oysters, surf and turf for two, and a Canadian wine flight as features. Reservations recommended.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "Steinbach Pistons vs. Winnipeg Blues",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "Southeast Event Centre, Steinbach",
-      "url": "https://www.flohockey.tv/teams/10277113-winnipeg-blues/event",
-      "blurb": "New Year's Eve MJHL junior hockey: the Steinbach Pistons host the Winnipeg Blues, a short drive southeast of the city. Early-evening puck drop; check the time before you go.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "roar"
-    },
-    {
-      "title": "Stonewall Family NYE",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "1:00 pm – 5:00 pm; fireworks 6:00 pm",
-      "venue": "Stonewall Quarry Park, Stonewall",
-      "url": "https://stonewall.ca/m/stonewall-quarry-park/family-new-years-eve-activities",
-      "blurb": "An early, free family New Year's Eve at Stonewall Quarry Park with skating on the lit pond, snowshoe and ski loans, tobogganing on Jimm's Hill, bonfires and free hot chocolate. Fireworks go up at 6 pm and are best watched from Jimm's Hill or your car.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "sky"
-    },
-    {
-      "title": "Tabula Rasa NYE Prix Fixe",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "5:00pm–late",
-      "venue": "Tabula Rasa & Solera, Osborne Village",
-      "url": "https://tableagent.com/winnipeg/tabula-rasa/event/293427/95-prix-fixe-dining-room/",
-      "blurb": "A $95 New Year's Eve prix fixe at Tabula Rasa & Solera, with dining room, tall-table, lounge and bar-top seatings. Book through TableAgent.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "The Countdown Crawl",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7:00 pm – 2:00 am",
-      "venue": "Lake of the Woods Brewing Company, 221 Carlton St (start)",
-      "url": "https://stayhappening.com/e/winnipeg-new-years-eve-party-2027-1-nye-bar-crawl-the-countdown-crawl-E118SB7UIUXN7",
-      "blurb": "A hosted 18+ New Year's Eve bar crawl. It starts with wristband pickup at Lake of the Woods Brewing, moves to Cordova Tapas & Wine, and ends with a midnight countdown at Shark Club. Tickets are tiered at about $24–$102 and capped at 400 people.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
-    },
-    {
-      "title": "Top Hats and Tiaras (Noon Year's)",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "11 AM–1 PM",
-      "venue": "Manitoba Children's Museum, The Forks",
-      "url": "https://childrensmuseum.com/feature_event/top-hats-and-tiaras/",
-      "blurb": "Dress up fancy, dance to The Solutions and count down to a noon balloon drop — New Year's Eve that ends before nap time. $20+GST ($18 early bird to Dec 5).",
-      "tags": [
-        "fam",
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "ripples"
-    },
-    {
-      "title": "Westview Dance Club NYE Gala",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Cocktails 6:00 pm, dinner 6:30 pm, dancing to 12:30 am",
-      "venue": "Masonic Memorial Centre, 420 Corydon Ave",
-      "url": "https://www.westviewdance.ca/events/",
-      "blurb": "A semi-formal to formal ballroom dinner-dance with a midnight toast. Tickets are $95, or $85 for members, and are final sale.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "Window Radio NYE",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "10:00 PM – 2:00 AM",
-      "venue": "Public Domain, 633 Portage Ave",
-      "url": "https://www.showpass.com/window-radio-nye/",
-      "blurb": "Window Radio's third New Year's Eve dance party, with DJs Dray, Taira, Mekai and YG Bean. It sold out in 2024 and 2025 and is listed as sold out again ($20).",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
-    },
-    {
-      "title": "Winnipeg Jets AA Showdown",
-      "date": "Dec 31 - Jan 3",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "Scotiabank Hockey For All Centre, 3969 Portage Ave",
-      "url": "https://www.hockeyforallcentre.com/tournaments/winnipeg-jets-aa-showdown",
-      "blurb": "A U15 Tier 2 minor hockey tournament at the Jets' four-rink Hockey For All Centre over the New Year's long weekend. It's a good stop for families who want to watch fast youth hockey.",
-      "tags": [
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "roar"
-    },
-    {
-      "title": "Winnipeg's Biggest NYE Party",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "9:00 PM – 2:00 AM",
-      "venue": "Canadian Museum for Human Rights, 85 Israel Asper Way",
-      "url": "https://allevents.in/winnipeg/winnipegs-biggest-new-years-eve-party-at-cmhr/2200031057485106",
-      "blurb": "An upscale, winter-themed NYE party inside the museum, with several DJs, a big dance floor, food, premium drinks and a midnight countdown. 18+, business casual. Tiered tickets run $35–$50 and the organizer expects a sellout.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": true,
-      "stream": "rapids"
-    },
-    {
-      "title": "Zabawa Sylwestrowa",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7:00 pm",
-      "venue": "Sokol St. Boniface",
-      "url": "https://allevents.in/winnipeg/zabawa-sylwestrowa-w-sokole-st-boniface/100002004873391283",
-      "blurb": "A traditional Polish New Year's Eve dance party (zabawa) at the Sokol hall in St. Boniface; tickets $100.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "confluence"
-    },
-    {
-      "title": "Ningiukulu Teevee: Stories from the Arctic",
-      "date": "Through Jan 17",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
-      "url": "https://www.wag.ca/exhibitions/ningiukulu-teevee/",
-      "blurb": "Prints by one of Canada's leading graphic artists that retell Inuit tales: creation stories, animal fables, the traveller Kiviuq and the sea spirit Sedna. Last chance: it closes Jan 17, 2027.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
-    },
-    {
-      "title": "Ryan Smoluk: Maze City",
-      "date": "Through May 3",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
-      "url": "https://www.wag.ca/exhibitions/ryan-smoluk-maze-city/",
-      "blurb": "Winnipeg artist Ryan Smoluk builds playful, darkly funny worlds from found objects and everyday materials, taking aim at climate change, consumerism and inequality through painting, sculpture and mixed media. Runs until May 3, 2027.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
-    },
-    {
-      "title": "Terra Cognita/Incognita: Revisiting the Landscape",
-      "date": "Through Nov 1, 2027",
-      "dateISO": "2026-12-31",
-      "time": "",
-      "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
-      "url": "https://www.wag.ca/exhibitions/terra-cognita-incognita/",
-      "blurb": "More than 125 historical and contemporary works from the WAG-Qaumajuq collection on how artists have pictured land as place, identity and memory, revisiting landscape art's colonial history. Runs until Nov 1, 2027.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
-    },
-    {
-      "title": "Canad Inns Winter Wonderland",
-      "date": "Through Jan 2",
-      "dateISO": "2026-12-31",
-      "time": "6:00 pm – 10:00 pm",
-      "venue": "Red River Exhibition Park, 3977 Portage Ave",
-      "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
-      "blurb": "Western Canada's largest drive-through holiday light show is in its final nights and ends Saturday, Jan 2. Admission is $30 per vehicle for 1–7 people, with higher rates for bigger groups. Buy tickets at the gate or at Canad Inns Destination Centres.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "South Winnipeg Family New Year Celebration",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "7:00 pm – midnight",
-      "venue": "The Church of Jesus Christ of Latter-day Saints, 45 Dalhousie Dr",
-      "url": "https://www.eventbrite.com/e/south-winnipeg-family-new-year-celebration-tickets-2007054570248",
-      "blurb": "A free, alcohol-free family evening that counts down to midnight. Register on Eventbrite.",
-      "tags": [
-        "free",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Zoo Lights",
-      "date": "Through Jan 3",
-      "dateISO": "2026-12-31",
-      "time": "5–10 pm (last entry 9 pm)",
-      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
-      "url": "https://www.assiniboinepark.ca/events/zoolights",
-      "blurb": "The zoo's after-dark holiday light walk, with millions of lights, carolers, winter characters and hot chocolate by the fire. This year Thomas Dambo's giant troll sculptures are along the paths too. Final nights run through Jan 3, with timed tickets ($18 + GST, kids 2 and under free) bought online in advance.",
-      "tags": [
-        "tix",
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "TROLLS: Save the Humans",
-      "date": "Through Feb 13",
-      "dateISO": "2026-12-31",
-      "time": "Zoo hours",
-      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
-      "url": "https://www.assiniboinepark.ca/trolls",
-      "blurb": "Six huge troll sculptures built from reclaimed materials by Danish artist Thomas Dambo, shown in Canada for the first time. Kids can touch, hug and photograph them. They stay along the zoo paths through Feb 13, 2027, included with zoo admission.",
-      "tags": [
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Eaton's Fairytale Vignettes",
-      "date": "Through Jan 3",
-      "dateISO": "2026-12-31",
-      "time": "Museum hours",
-      "venue": "Manitoba Children's Museum, 45 Forks Market Rd",
-      "url": "https://childrensmuseum.com/exhibit/eatons-fairytale-vignettes/",
-      "blurb": "The Eaton's store holiday displays are back: 15 fairytale scenes with more than 300 pieces, including Cinderella, Humpty Dumpty and Three Blind Mice, plus animatronic woodland characters. Last days are through Jan 3, free with museum admission.",
-      "tags": [
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Winter Break in the Hangar",
-      "date": "Through Jan 3",
-      "dateISO": "2026-12-31",
-      "time": "Museum hours",
-      "venue": "Royal Aviation Museum of Western Canada, 2088 Wellington Ave",
-      "url": "https://www.todocanada.ca/city/winnipeg/event/winter-break-in-the-hangar/",
-      "blurb": "School-break activities among the historic aircraft, plus the indoor playground and a daily STEM program normally kept for school groups, led by a certified educator. Runs through Jan 3, included with admission.",
-      "tags": [
-        "fam"
-      ],
-      "sellout": false,
-      "stream": "ripples"
-    },
-    {
-      "title": "Grandpa's Home Alone",
-      "date": "Through Jan 10",
-      "dateISO": "2026-12-31",
-      "time": "Thu–Sun; doors 6pm (5pm Sun)",
-      "venue": "Destination Dinner Stage, Canad Inns Fort Garry, 1824 Pembina Hwy",
-      "url": "https://www.canadinns.com/destination-dinner-stage/",
-      "blurb": "Holiday dinner-theatre comedy: a cranky grandpa left behind for the holidays outwits a pair of crooks with pranks and traps. Plays Thursday to Sunday until January 10, 2027, with dinner included.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "deep"
-    },
-    {
-      "title": "Streetheart",
-      "date": "Dec 31",
-      "dateISO": "2026-12-31",
-      "time": "Doors 8 pm",
-      "venue": "Club Regent Event Centre, 1425 Regent Ave W",
-      "url": "https://www.songkick.com/concerts/43416300-streetheart-at-club-regent-event-centre",
-      "blurb": "Canadian rock veterans Streetheart ring in 2027 with a New Year's Eve show at Club Regent. Tickets through Ticketmaster.",
-      "tags": [
-        "tix"
-      ],
-      "sellout": false,
-      "stream": "rapids"
-    },
     {
       "title": "Arden Men's Bonspiel",
       "date": "Jan 1-3",
@@ -1026,6 +167,149 @@
       ],
       "sellout": false,
       "stream": "horizon"
+    },
+    {
+      "title": "Zoo Lights",
+      "date": "Jan 1-3",
+      "dateISO": "2027-01-01",
+      "time": "5:00 pm – 10:00 pm (last entry 9 pm)",
+      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+      "url": "https://www.assiniboinepark.ca/events/zoolights",
+      "blurb": "The last three nights of the Zoo's holiday light festival, which wraps up Jan 3. Expect millions of lights, carollers, winter characters and hot chocolate by the fire, with Thomas Dambo's giant troll sculptures along the paths. Tickets are $18 + GST for ages 3 and up and are timed, so book online ahead.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "TROLLS: Save the Humans",
+      "date": "Through Feb 13",
+      "dateISO": "2027-01-01",
+      "time": "Zoo hours",
+      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+      "url": "https://www.assiniboinepark.ca/trolls",
+      "blurb": "This is the first Canadian stop for Danish artist Thomas Dambo's six giant trolls built from reclaimed materials. Kids can touch, hug and photograph them along the outdoor paths until Feb 13. Included with Zoo admission, and there are nature-themed troll activities on weekends.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Winter Break in the Hangar",
+      "date": "Jan 1-3",
+      "dateISO": "2027-01-01",
+      "time": "10:00 am – 4:00 pm",
+      "venue": "Royal Aviation Museum of Western Canada, 2088 Wellington Ave",
+      "url": "https://www.royalaviationmuseum.com/event/winter-break-in-the-hangar/",
+      "blurb": "The museum's winter-break program ends Jan 3, with daily hangar activities for kids tired of being stuck at home. Come explore the aircraft and try hands-on fun during the holidays.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Eaton's Fairytale Vignettes",
+      "date": "Through Jan 3",
+      "dateISO": "2027-01-01",
+      "time": "Museum hours (extended holiday hours)",
+      "venue": "Manitoba Children's Museum, 45 Forks Market Rd",
+      "url": "https://childrensmuseum.com/exhibit/eatons-fairytale-vignettes/",
+      "blurb": "The final days to see the historic animated fairytale windows from the old Eaton's store, a Winnipeg holiday tradition. On display with the museum's extended winter holiday hours until Jan 3.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Canad Inns Winter Wonderland",
+      "date": "Through Jan 2",
+      "dateISO": "2027-01-01",
+      "time": "6:00–10:00 PM nightly",
+      "venue": "Red River Exhibition Park (West Gate), 3977 Portage Ave",
+      "url": "https://www.redriverex.com/events/canad-inns-winter-wonderland/",
+      "blurb": "Last nights of the 3.1 km drive-through holiday light show: more than two million lights, a 90-foot LED tree, pond skating, food trucks and free horse-drawn hayrides on weekends. It ends Jan 2. Admission is $30 per vehicle for up to 7 people.",
+      "tags": [
+        "tix",
+        "fam"
+      ],
+      "sellout": false,
+      "stream": "ripples"
+    },
+    {
+      "title": "Maro Matcha Pop-Up",
+      "date": "Through Jan 2",
+      "dateISO": "2027-01-01",
+      "time": "10:00 AM - 8:00 PM",
+      "venue": "The Forks Market (Unit 133), 1 Forks Market Rd",
+      "url": "https://www.theforks.com/events/calendar-of-events/event/1337",
+      "blurb": "Maro Matcha's holiday pop-up at The Forks Market serves freshly whisked matcha drinks. It started Dec 29 and its last day is Saturday, Jan 2.",
+      "tags": [],
+      "sellout": false,
+      "stream": "confluence"
+    },
+    {
+      "title": "Ryan Smoluk: Maze City",
+      "date": "Through May 3",
+      "dateISO": "2027-01-01",
+      "time": "Wed 11am-9pm; Thu-Sun 11am-5pm",
+      "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
+      "url": "https://www.wag.ca/exhibitions/ryan-smoluk-maze-city/",
+      "blurb": "Painting, sculpture and assemblage by Winnipeg artist Ryan Smoluk. He builds playful, darkly funny worlds out of found and discarded materials that take on climate change, plastic pollution and consumerism, shaped by his neurodivergent perspective. On view until May 3, 2027.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "Terra Cognita/Incognita: Revisiting the Landscape",
+      "date": "Through Nov 1",
+      "dateISO": "2027-01-01",
+      "time": "Wed 11am-9pm; Thu-Sun 11am-5pm",
+      "venue": "WAG-Qaumajuq, 300 Memorial Blvd",
+      "url": "https://www.wag.ca/exhibitions/terra-cognita-incognita/",
+      "blurb": "Artists from several generations rethink landscape art with climate change in mind. This long-running WAG-Qaumajuq group show is on view until November 1, 2027.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "Nichol Marsch: Moonlight / klayr di leun",
+      "date": "Through Jan 29",
+      "dateISO": "2027-01-01",
+      "time": "",
+      "venue": "Gallery 1C03, Centennial Hall, University of Winnipeg, 515 Portage Ave",
+      "url": "https://www.uwinnipeg.ca/art-gallery/current-programming.html",
+      "blurb": "Nichol Marsch's solo exhibition at UWinnipeg's Gallery 1C03 runs until January 29, 2027. On Thursday, January 14 from noon to 2pm there is a Bead Club with Marsch and Jessie Jannuska.",
+      "tags": [
+        "free"
+      ],
+      "sellout": false,
+      "stream": "deep"
+    },
+    {
+      "title": "Maya de Forest: my brain like strips of confetti",
+      "date": "Through Jan 15",
+      "dateISO": "2027-01-01",
+      "time": "",
+      "venue": "School of Art Gallery, University of Manitoba (Main Gallery)",
+      "url": "https://umanitoba.ca/art/school-of-art-gallery",
+      "blurb": "Maya de Forest cuts up and recombines the archive of her late father, U of M architecture professor Claude Pierre de Forest, into video, collage, sculpture and installation, using his slides, notebooks and 1960s-70s counterculture videotapes. Last chance: it closes January 15, 2027, and the gallery may be on holiday closure early in the month.",
+      "tags": [
+        "free"
+      ],
+      "sellout": false,
+      "stream": "deep"
     },
     {
       "title": "Alive in the Woods",
@@ -1801,6 +1085,20 @@
       ],
       "sellout": false,
       "stream": "horizon"
+    },
+    {
+      "title": "Free Weekly Swing Dance and Lesson",
+      "date": "Jan 5",
+      "dateISO": "2027-01-05",
+      "time": "7:30–10:30 PM",
+      "venue": "River City Sports Bar & Events Centre, 300-1395 Ellice Ave",
+      "url": "https://wpgforfree.ca/event/free-weekly-swing-dance-and-lesson/2027-01-05/",
+      "blurb": "A free weekly swing night that starts with a beginner lesson and then opens the floor for social dancing. It happens every Tuesday.",
+      "tags": [
+        "free"
+      ],
+      "sellout": false,
+      "stream": "rapids"
     },
     {
       "title": "Chocolate, Cheese & Wine: Comfort Collection",
@@ -3266,6 +2564,20 @@
       ],
       "sellout": true,
       "stream": "horizon"
+    },
+    {
+      "title": "An Introduction to Spoken Word and Slam Poetry with Steve Locke",
+      "date": "Jan 14",
+      "dateISO": "2027-01-14",
+      "time": "11:30 AM – 12:45 PM",
+      "venue": "St. John's College, Room 118, University of Manitoba",
+      "url": "https://www.umanitoba.ca/arts/centre-creative-writing-and-oral-culture",
+      "blurb": "Slam poet Steve Locke opens the U of M Centre for Creative Writing and Oral Culture's winter season with an introduction to spoken word and slam. It's free and you don't need to register. Free spoken-word workshops follow on Thursdays from Jan 21.",
+      "tags": [
+        "free"
+      ],
+      "sellout": false,
+      "stream": "deep"
     },
     {
       "title": "Astronomy Night",
@@ -5418,6 +4730,20 @@
       "stream": "horizon"
     },
     {
+      "title": "Celebratory Cakes & Decorating",
+      "date": "Jan 26",
+      "dateISO": "2027-01-26",
+      "time": "5:00 PM - 9:00 PM",
+      "venue": "Commonwealth College, 991 St. James St",
+      "url": "https://allevents.in/winnipeg/celebratory-cakes-and-decorating/200031001453148",
+      "blurb": "An evening of hands-on cake baking and decorating at Commonwealth College's culinary kitchen. It's run by the same program as the croissant workshop in February.",
+      "tags": [
+        "tix"
+      ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
       "title": "Flying Embers and a Fortress",
       "date": "Jan 27",
       "dateISO": "2027-01-27",
@@ -5651,6 +4977,18 @@
       "tags": [
         "tix"
       ],
+      "sellout": false,
+      "stream": "horizon"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "Jan 28",
+      "dateISO": "2027-01-28",
+      "time": "6:00 PM – 8:00 PM",
+      "venue": "Daily Bread, St. John's College, University of Manitoba",
+      "url": "https://www.umanitoba.ca/arts/centre-creative-writing-and-oral-culture",
+      "blurb": "Poetry and spoken-word open mic hosted by the U of M Centre for Creative Writing and Oral Culture, right after its 'Confessional Poem' workshop. Later dates are Feb 25 and Mar 25.",
+      "tags": [],
       "sellout": false,
       "stream": "horizon"
     },
